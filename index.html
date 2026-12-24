@@ -4,118 +4,174 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Attilas 作品集</title>
-<meta name="claude:search" content="Attilas 的個人作品集網站，一頁式。以格子列出投資儀表板與卡牌桌遊友情破壞器等作品，點進去可看截圖與說明，並附簡短自我介紹。白底搭配鈷藍色塊與黃色重點，風格簡潔專業。Personal portfolio, showcase page.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<meta name="claude:search" content="Attilas 的個人作品集網站。封面是會隨滑鼠起伏的黑色立體方塊，往下依系統、遊戲等類別瀏覽作品，點進去可看截圖與說明，並列出技能與自我介紹。全黑素色風格。Personal portfolio, dark minimal showcase page.">
+<meta name="description" content="Attilas 的作品集：遇到問題，就自己做一個來解決。">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#10131c);--ink:light-dark(#151823,#f1f3fa);--soft:light-dark(#555b6e,#b3b9cb);--line:light-dark(#d9dce5,#343a4c);--blue:light-dark(#1f3fd6,#2a49dc);--link:light-dark(#1f3fd6,#9db0ff);--sun:#ffd23f}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
-.band{padding:clamp(48px,7vw,88px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
-h1,h2,h3,p,ol,ul{margin:0}h1,h2{font-weight:900;line-height:1.2;text-wrap:balance}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:32px}h3{font-size:21px;line-height:1.4}
-a{color:var(--link)}a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.todo{background:var(--sun);color:#151823;padding:1px 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-svg{display:block;width:100%;height:auto}
+:root{color-scheme:dark;--bg:#0a0a0b;--panel:#121214;--ink:#e6e6e3;--soft:#a2a2a0;--line:#2b2b2e;--lit:#c4c2be;--pad:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure{margin:0}h1,h2{font-weight:300;line-height:1.25;text-wrap:balance}h2{font-size:clamp(28px,4vw,46px)}h3{font-weight:500;font-size:clamp(20px,2vw,26px);line-height:1.4}
+a{color:inherit}a:focus-visible{outline:2px solid var(--lit);outline-offset:4px}img,canvas{display:block}[hidden]{display:none!important}
+.in{max-width:1360px;margin:auto}.band{padding:clamp(64px,9vw,132px) var(--pad);border-top:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:4px;background:var(--lit);color:#0a0a0b;font-weight:500;text-decoration:none;transition:background .2s}.btn:hover{background:#dddbd7}
+.btn.line{background:#0a0a0bcc;color:var(--ink);box-shadow:inset 0 0 0 1px #4a4a4d}.btn.line:hover{background:#1d1d20}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{background:var(--blue);color:#fff;padding-top:20px}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;margin-bottom:clamp(32px,5vw,64px)}
-nav b{font-size:20px;margin-right:auto}nav a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
-.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
-h1{font-size:clamp(33px,5vw,52px)}.top p{margin:20px 0 28px;font-size:17px;max-width:30em}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--sun);color:#151823;font-weight:700;text-decoration:none;border-radius:6px}.btn:hover{background:#ffe07a}
-@media(max-width:640px){.top{grid-template-columns:minmax(0,1fr)}nav b{width:100%}}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:clamp(14px,3vw,40px);min-height:64px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line)}
+.bar a{text-decoration:none;min-height:44px;display:flex;align-items:center;color:var(--soft);transition:color .2s}.bar a:hover{color:var(--ink)}.bar a:first-child{margin-right:auto;color:var(--ink);font-size:20px;font-weight:500}
 </style>
-<div data-view="home"><header class="band hero"><div class="in">
-<nav><b>Attilas</b><a href="#work">作品</a><a href="#about">關於我</a></nav>
-<div class="top">
-<div><h1>Attilas<br>的作品集</h1>
-<p>我喜歡把想法規劃成可以實際使用的東西。這裡收錄我做過的系統和遊戲。</p>
-<a class="btn" href="#work">看作品</a></div>
-<svg viewBox="0 0 560 420" role="img" aria-label="一個網頁從左邊的線框草圖，變成右邊完成的樣子">
-<defs><clipPath id="l"><path d="M0 0H310L230 420H0Z"/></clipPath><clipPath id="r"><path d="M310 0H560V420H230Z"/></clipPath></defs>
-<path d="M36 46H548V414H36Z" fill="#132a9b"/>
-<g clip-path="url(#l)"><rect x="20" y="24" width="512" height="372" rx="10" fill="#1a36bd"/>
-<g fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 6"><rect x="21" y="25" width="510" height="370" rx="10"/><path d="M20 60H532M52 98H512V228H52ZM52 98L512 228M52 228L512 98"/><rect x="52" y="252" width="140" height="112"/><rect x="212" y="252" width="140" height="112"/></g>
-<g fill="none" stroke="#fff" stroke-width="2"><circle cx="42" cy="42" r="5"/><circle cx="60" cy="42" r="5"/><circle cx="78" cy="42" r="5"/></g></g>
-<g clip-path="url(#r)"><rect x="20" y="24" width="512" height="372" rx="10" fill="#fff"/><path d="M20 60H532V34a10 10 0 0 0-10-10H20Z" fill="#e6e9f5"/><rect x="380" y="36" width="130" height="12" rx="6" fill="#c3c9e0"/>
-<rect x="52" y="98" width="460" height="130" fill="#ffd23f"/><circle cx="452" cy="146" r="28" fill="#fff3c4"/><path d="M270 228C330 160 370 172 410 200S480 196 512 176V228Z" fill="#ef7b45"/><path d="M340 228C400 196 450 210 512 206V228Z" fill="#c9572a"/>
-<rect x="212" y="252" width="140" height="64" fill="#1f3fd6"/><rect x="372" y="252" width="140" height="64" fill="#ef7b45"/>
-<g fill="#151823"><rect x="212" y="328" width="110" height="9"/><rect x="372" y="328" width="96" height="9"/></g><g fill="#b9bfd2"><rect x="212" y="346" width="140" height="6"/><rect x="212" y="358" width="116" height="6"/><rect x="372" y="346" width="140" height="6"/><rect x="372" y="358" width="124" height="6"/></g></g>
-<path d="M310 0L230 420" stroke="#ffd23f" stroke-width="5"/>
-</svg>
-</div></div></header>
+<header class="bar"><a href="#home">Attilas</a><a href="#work">作品</a><a href="#skills">技能</a><a href="#about">關於</a></header>
+<main>
+<div data-view="home">
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
-.card{display:block;color:var(--ink);text-decoration:none}.card img,.card svg{display:block;width:100%;aspect-ratio:36/23;height:auto;object-fit:cover;object-position:left top;border-radius:6px;margin-bottom:18px}
-.card h3{font-size:22px}.card p{color:var(--soft);margin:4px 0 8px}.card span{color:var(--link);font-weight:700}.card:hover span,.card:hover h3{text-decoration:underline;text-underline-offset:4px}
-[hidden]{display:none!important}.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;margin-bottom:16px}.proj h1{font-size:clamp(30px,4.4vw,44px);outline:0}.detail .info{margin-top:0}.detail .game{margin-top:0}
-@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}}.proj p{margin-top:8px;color:var(--soft)}.proj .todo{color:#151823}
-.proj img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
-.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px 48px;margin:28px 0 36px}
-dl{margin:0}dl div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}dt{font-weight:700}dd{margin:0;color:var(--soft)}
-.play{margin-top:20px}.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}figure{margin:0}figcaption{margin-top:8px;font-weight:700}
-.note{font-size:14px;margin-top:20px}.game{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;align-items:center;margin-top:clamp(56px,7vw,88px)}
-@media(max-width:700px){.info,.shots,.game{grid-template-columns:minmax(0,1fr)}}
+.hero{position:relative;min-height:calc(100vh - 65px);min-height:calc(100svh - 65px);display:flex;align-items:flex-end;padding:48px var(--pad) clamp(40px,7vh,88px);overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(75deg,#0a0a0bf2 8%,#0a0a0b99 42%,#0a0a0b00 72%)}
+.hero h1{font-size:clamp(36px,6.2vw,92px);line-height:1.18}.hero p{max-width:34em;margin:24px 0 32px;font-size:clamp(16px,1.3vw,19px);color:#c9c9c6}.row{display:flex;flex-wrap:wrap;gap:12px}
 </style>
+<section class="hero" id="home"><canvas id="field" aria-hidden="true"></canvas>
+<div><h1>遇到問題，<br>就自己做一個來解決</h1>
+<p>我是 Attilas。我負責想清楚要做什麼、怎麼運作、哪裡該改，再讓 AI 把程式寫出來，做成真的能用的系統和遊戲。</p>
+<div class="row"><a class="btn" href="#work">看作品</a><a class="btn line" href="#about">關於我</a></div></div></section>
 
-<section class="band" id="work"><div class="in"><h2>作品</h2>
-<div class="cards">
-<a class="card" href="#dashboard"><img src="market.webp" width="1800" height="841" alt=""><h3>投資儀表板</h3><p>股票、期貨與總經指標的整合管理系統</p><span>查看作品</span></a>
-<a class="card" href="#game"><img src="game-title.webp" width="1464" height="823" alt="" style="object-position:center"><h3>友情破壞器</h3><p>藏好國王、結盟再背叛的回合制卡牌桌遊</p><span>查看作品</span></a>
-</div>
+<style>
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px clamp(24px,4vw,72px)}.cat+.cat{margin-top:clamp(56px,8vw,120px)}.cat>div>p{color:var(--soft);margin-top:10px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.card{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:border-color .25s}.card:hover{border-color:#6a6a6d}
+.pic{overflow:hidden;border-bottom:1px solid var(--line)}.pic img{width:100%;aspect-ratio:16/8;height:auto;object-fit:cover;object-position:left top;filter:brightness(.88);transition:transform .5s,filter .3s}.card:hover img{transform:scale(1.02);filter:none}
+.txt{display:flex;flex-wrap:wrap;align-items:end;gap:12px 32px;padding:clamp(18px,2.4vw,32px)}.txt div{flex:1 1 260px}.txt p{color:var(--soft);margin-top:6px}.txt span{color:var(--lit);border-bottom:1px solid #6a6a6d}
+@media(max-width:820px){.cat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in">
+<div class="cat"><div><h2>系統</h2><p>把散落各處的資料和流程，收進同一個地方。</p></div><div class="list">
+<a class="card" href="#dashboard"><div class="pic"><img src="market.webp" width="1800" height="841" alt=""></div><div class="txt"><div><h3>投資儀表板</h3><p>股票、期貨與總經指標的整合管理系統</p></div><span>看截圖與說明</span></div></a>
+</div></div>
+<div class="cat"><div><h2>遊戲</h2><p>從規則開始設計，再依玩家回饋一版一版改。</p></div><div class="list">
+<a class="card" href="#game"><div class="pic"><img src="game-board.webp" width="1464" height="823" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器</h3><p>藏好國王、結盟再背叛的回合制卡牌桌遊</p></div><span>看截圖與說明</span></div></a>
+</div></div>
 </div></section>
 
 <style>
-.end{background:var(--sun);color:#151823}.end h2{margin-bottom:16px}
-.end p{font-size:18px;max-width:36em}
-footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
+.sk{background:var(--panel)}.sk h2{margin-bottom:clamp(28px,4vw,56px)}.sk dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1.4fr);gap:8px clamp(20px,4vw,64px);padding:clamp(18px,2vw,28px) 0;border-top:1px solid var(--line)}
+.sk dt{font-size:clamp(19px,1.8vw,24px);font-weight:500;line-height:1.5}.sk dd+dd{color:var(--soft)}
+@media(max-width:820px){.sk dl>div{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band end" id="about"><div class="in"><h2>關於我</h2><p>我是 Attilas，擅長釐清需求、規劃系統架構，並從使用者回饋找出該改的地方。程式開發由 AI 協助完成。</p></div></section>
+<section class="band sk" id="skills"><div class="in"><h2>我會做的事，和做過的證明</h2><dl>
+<div><dt>釐清需求</dt><dd>把「好麻煩」拆成具體要解決的問題，決定先做什麼、不做什麼。</dd><dd>投資儀表板：把自己管理投資的需求，整理成一套完整系統</dd></div>
+<div><dt>規劃系統架構</dt><dd>把大系統切成各自獨立的模組，讓功能可以一個一個加上去。</dd><dd>投資儀表板：股票 11 個模組、期貨 6 個模組</dd></div>
+<div><dt>設計規則</dt><dd>訂出清楚的規則，讓每個選擇都有意義。</dd><dd>友情破壞器：32 種卡牌、10 種國王技能、2 種模式</dd></div>
+<div><dt>測試與改善</dt><dd>找人實際使用，從回饋裡找出真正該改的地方。</dd><dd>友情破壞器：依試玩回饋更新到 v0.8.1</dd></div>
+<div><dt>和 AI 協作開發</dt><dd>給 AI 明確的方向，檢查成果，不對就調整到能用為止。</dd><dd>這裡的每一件作品，包括這個網站</dd></div>
+</dl></div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,7vw,120px)}.ab p+p{margin-top:20px}.ab p{max-width:34em;color:#c9c9c6}
+@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about"><div class="in ab">
+<h2>我用 AI 開發，而且不打算藏</h2><div><p>需求、架構、規則和測試由我負責，程式由 AI 撰寫。對我來說，重點是問題有沒有解決。</p><p>我習慣凡事自己來，也喜歡找樂子。很多作品的起點都一樣：現成的太貴或太麻煩，乾脆自己做。</p></div>
+</div></section>
 </div>
-<main>
+
+<style>
+.detail{border-top:0;padding-top:32px}.back{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);margin-bottom:20px}.detail h1{font-size:clamp(34px,5vw,64px);outline:0}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,88px);margin-bottom:clamp(32px,4vw,56px)}.info p{margin-top:16px;color:#c9c9c6}.info .btn{margin-top:24px}
+.info dl div{display:grid;grid-template-columns:4em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}.info dt{font-weight:500}.info dd{color:var(--soft)}
+.detail img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px 28px;margin-top:28px}figcaption{margin-top:10px}.note{margin-top:28px;font-size:14px;color:var(--soft)}
+@media(max-width:820px){.info{grid-template-columns:minmax(0,1fr)}}
+</style>
 <section class="band detail" data-view="dashboard" hidden><div class="in"><a class="back" href="#work">← 回到作品</a>
-<article class="proj"><div class="info"><div><h1 tabindex="-1">投資儀表板</h1><p>把股票、期貨和總體經濟指標集中在同一個系統，從記錄交易、查看損益到回測策略，不必在多個工具之間切換。</p><p>我負責：架構規劃、需求定義、測試與改善。</p></div>
+<div class="info"><div><h1 tabindex="-1">投資儀表板</h1><p>把股票、期貨和總體經濟指標集中在同一個系統，從記錄交易、查看損益到回測策略，不必在多個工具之間切換。</p><p>我負責：架構規劃、需求定義、測試與改善。</p></div>
 <dl><div><dt>股票</dt><dd>總覽、持股、交易、基本面、技術面、市場總覽、資金異動、資產水位、資金成分、觀察清單、到價提醒</dd></div><div><dt>期貨</dt><dd>回測、警示、牛熊判斷、交易紀錄、持有部位、損益統計</dd></div><div><dt>其他</dt><dd>總經指標、新聞、Discord 到價通知、深色與淺色介面</dd></div></dl></div>
-<img src="market.webp" width="1800" height="841" alt="投資儀表板的市場總覽，顯示台股與美股指數和走勢對比圖">
-<div class="shots" style="margin-top:28px">
+<img src="market.webp" width="1800" height="841" alt="市場總覽，顯示台股與美股指數和走勢對比圖">
+<div class="shots">
 <figure><img src="stock.webp" width="1200" height="686" loading="lazy" alt="股票管理首頁，列出 11 個功能模組"><figcaption>股票：11 個功能模組</figcaption></figure>
 <figure><img src="futures.webp" width="1200" height="683" loading="lazy" alt="期貨管理首頁，列出 6 個功能模組"><figcaption>期貨：6 個功能模組</figcaption></figure>
 <figure><img src="backtest.webp" width="1200" height="685" loading="lazy" alt="期貨策略回測的參數設定畫面"><figcaption>期貨策略回測：自訂資金、保證金與期間</figcaption></figure>
-<figure><img src="macro.webp" width="1200" height="684" loading="lazy" alt="總經指標頁，列出 VIX、美債利率、黃金與原油"><figcaption>總經指標：VIX、美債利率、黃金、原油</figcaption></figure>
-</div><p class="note">畫面中的數據為測試資料，不是真實行情或資產。</p></article>
-</div></section>
+<figure><img src="macro.webp" width="1200" height="684" loading="lazy" alt="總經指標頁"><figcaption>總經指標：VIX、美債利率、黃金、原油</figcaption></figure>
+</div><p class="note">畫面中的數據為測試資料，不是真實行情或資產。</p></div></section>
+
 <section class="band detail" data-view="game" hidden><div class="in"><a class="back" href="#work">← 回到作品</a>
-<article class="proj">
-<div class="info"><div><h1 tabindex="-1">友情破壞器</h1><p>每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，想辦法找出別人的國王。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><a class="btn play" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a></div>
+<div class="info"><div><h1 tabindex="-1">友情破壞器</h1><p>每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，想辦法找出別人的國王。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a></div>
 <dl><div><dt>人數</dt><dd>4～8 人局，單機可對戰 3～7 個 AI</dd></div><div><dt>模式</dt><dd>淘汰模式、生存模式</dd></div><div><dt>卡牌</dt><dd>基本 15 種、擴充 17 種，另有 10 種國王技能</dd></div><div><dt>AI</dt><dd>5 種難度，高難度會欺騙、推理國王位置</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器，手機需橫向</dd></div></dl></div>
-<img src="game-board.webp" width="1464" height="823" alt="四人對局的牌桌，自己的棋子在中央，手牌在下方">
-<div class="shots" style="margin-top:28px">
+<img src="game-board.webp" width="1464" height="823" alt="四人對局的牌桌">
+<div class="shots">
 <figure><img src="game-king.webp" width="1464" height="823" loading="lazy" alt="從五顆相同的棋子中選一顆當國王"><figcaption>開局：選一顆棋子當國王</figcaption></figure>
-<figure><img src="game-shop.webp" width="1464" height="823" loading="lazy" alt="遊戲中的商店，列出 13 種可購買的卡牌"><figcaption>商店：買了什麼，對手看不到</figcaption></figure>
-<figure><img src="game-codex.webp" width="1464" height="823" loading="lazy" alt="卡牌圖鑑，全部 32 種卡牌"><figcaption>圖鑑：32 種卡牌一次看完</figcaption></figure>
-<figure><img src="game-title.webp" width="1464" height="823" loading="lazy" alt="友情破壞器主選單"><figcaption>主選單</figcaption></figure>
-</div><p class="note">試玩版 v0.8.1，仍在依玩家回饋調整。</p></article>
-</div></section>
+<figure><img src="game-shop.webp" width="1464" height="823" loading="lazy" alt="遊戲中的商店"><figcaption>商店：買了什麼，對手看不到</figcaption></figure>
+<figure><img src="game-codex.webp" width="1464" height="823" loading="lazy" alt="卡牌圖鑑"><figcaption>圖鑑：32 種卡牌一次看完</figcaption></figure>
+<figure><img src="game-title.webp" width="1464" height="823" loading="lazy" alt="主選單"><figcaption>主選單</figcaption></figure>
+</div><p class="note">試玩版 v0.8.1，仍在依玩家回饋調整。</p></div></section>
 </main>
+<style>footer{padding:28px var(--pad);border-top:1px solid var(--line);font-size:14px;color:var(--soft)}</style>
 <footer><div class="in">© 2026 Attilas</div></footer>
+
 <script>
 {
+// 切換首頁與作品頁
 const views=[...document.querySelectorAll('[data-view]')];
 const show=first=>{
-  const h=location.hash.slice(1),v=views.find(x=>x.dataset.view===h&&h!=='home')||views[0];
+  const h=location.hash.slice(1),v=views.find(x=>x.dataset.view===h)||views[0];
   views.forEach(x=>x.hidden=x!==v);
   if(v!==views[0]){scrollTo({top:0,behavior:'instant'});if(first!==true)v.querySelector('h1').focus({preventScroll:true})}
+  else if(h==='home')scrollTo({top:0,behavior:'instant'});
   else if(h&&document.getElementById(h))document.getElementById(h).scrollIntoView({behavior:'instant'});
 };
 addEventListener('hashchange',show);show(true);
+
+// 封面：會隨滑鼠起伏的方塊
+const c=document.getElementById('field'),g=c.getContext('2d'),hero=c.parentElement;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=0,H=0,a=0,tiles=[],mx=-1e4,my=-1e4,seen=true,last=0;
+const rnd=(i,j)=>{const s=Math.sin(i*127.1+j*311.7)*43758.5453;return s-Math.floor(s)};
+const size=()=>{
+  const r=hero.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(!r.width)return;
+  W=r.width;H=r.height;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0);
+  a=Math.max(74,Math.min(150,W/10.5));tiles=[];
+  const n=Math.ceil(W/a+H/a)+4,lx=W*(W<700?.72:.74),ly=H*(W<700?.26:.5);let best=null,bd=1e9;
+  for(let s=-4;s<n*2;s++)for(let i=-n;i<=n*2;i++){
+    const j=s-i,x=(i-j)*a,y=(i+j)*a*.56;
+    if(x<-a*1.2||x>W+a*1.2||y<-a||y>H+a*1.6)continue;
+    const t={x,y,r:rnd(i,j),p:rnd(j,i)*6.3,h:0,lit:false};tiles.push(t);
+    const q=Math.hypot(x-lx,y-ly);if(q<bd){bd=q;best=t}
+  }
+  if(best)best.lit=true;draw(performance.now());
+};
+const poly=(f,...p)=>{g.beginPath();g.moveTo(p[0],p[1]);for(let k=2;k<p.length;k+=2)g.lineTo(p[k],p[k+1]);g.closePath();g.fillStyle=f;g.fill()};
+const gray=v=>{v=Math.round(v);return `rgb(${v},${v},${v+1})`};
+const draw=now=>{
+  g.fillStyle='#050506';g.fillRect(0,0,W,H);
+  const w=a*.965,b=a*.56*.965;
+  for(const t of tiles){
+    const near=Math.max(0,1-Math.hypot(t.x-mx,(t.y-my)*1.5)/(a*3.2));
+    const goal=t.r*a*.5+(still?0:Math.sin(now/2600+t.p)*a*.05)+near*near*a*.42+(t.lit?a*.34:0);
+    t.h+=(goal-t.h)*(still||!t.h?1:.08);
+    const x=t.x,y=t.y-t.h,k=t.y+a*1.3,L=.55+.45*Math.min(1,Math.max(0,x/W)),up=near*14;
+    let s=g.createLinearGradient(0,y,0,y+a*1.5);s.addColorStop(0,gray((t.lit?40:19)*L));s.addColorStop(1,'#040405');
+    poly(s,x-w,y,x,y+b,x,k+b,x-w,k);
+    s=g.createLinearGradient(0,y,0,y+a*1.5);s.addColorStop(0,gray((t.lit?58:30)*L+up*.5));s.addColorStop(1,'#050506');
+    poly(s,x+w,y,x,y+b,x,k+b,x+w,k);
+    s=g.createLinearGradient(x-w,y-b,x+w,y+b);
+    if(t.lit){s.addColorStop(0,'#8f8c87');s.addColorStop(1,'#b9b5af')}else{const v=(17+t.r*15)*L+up;s.addColorStop(0,gray(v*.7));s.addColorStop(1,gray(v*1.35))}
+    poly(s,x,y-b,x+w,y,x,y+b,x-w,y);
+    const e=Math.max(1.6,a*.024);
+    s=g.createLinearGradient(x,y+b,x+w,y);const m=(t.lit?235:(58+t.r*92)*L+up*4);s.addColorStop(0,gray(Math.min(240,m)));s.addColorStop(1,gray(m*.4));
+    poly(s,x,y+b,x+w,y,x+w,y+e,x,y+b+e);
+    s=g.createLinearGradient(x-w,y,x,y+b);s.addColorStop(0,gray(m*.18));s.addColorStop(1,gray(m*.62));
+    poly(s,x-w,y,x,y+b,x,y+b+e,x-w,y+e);
+  }
+};
+const loop=now=>{if(!still&&seen&&!document.hidden&&W&&now-last>30){last=now;draw(now)}requestAnimationFrame(loop)};
+const ro=new ResizeObserver(size);ro.observe(hero);
+const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting});io.observe(hero);
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+hero.addEventListener('pointerleave',()=>{mx=my=-1e4});
+size();requestAnimationFrame(loop);
 }
 </script>
 </body>
