@@ -53,7 +53,7 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--lit);outline-offset:4px}
 <a class="card" href="#dashboard"><div class="pic"><img src="market.webp" width="1800" height="841" alt=""></div><div class="txt"><div><h3>投資儀表板</h3><p>股票、期貨與總經指標的整合管理系統</p></div><span>看截圖與說明</span></div></a>
 </div></div>
 <div class="cat"><div><h2>遊戲</h2><p>從規則開始設計，再依玩家回饋一版一版改。</p></div><div class="list">
-<a class="card" href="#game"><div class="pic"><img src="game-board.webp" width="1464" height="823" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器</h3><p>藏好國王、結盟再背叛的回合制卡牌桌遊</p></div><span>看截圖與說明</span></div></a>
+<a class="card" href="#game"><div class="pic"><img src="game-board.webp" width="1600" height="900" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器</h3><p>藏好國王、結盟再背叛的回合制卡牌桌遊</p></div><span>看截圖與說明</span></div></a>
 </div></div>
 </div></section>
 
@@ -65,8 +65,8 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--lit);outline-offset:4px}
 <section class="band sk" id="skills"><div class="in"><h2>我會做的事，和做過的證明</h2><dl>
 <div><dt>釐清需求</dt><dd>把「好麻煩」拆成具體要解決的問題，決定先做什麼、不做什麼。</dd><dd>投資儀表板：把自己管理投資的需求，整理成一套完整系統</dd></div>
 <div><dt>規劃系統架構</dt><dd>把大系統切成各自獨立的模組，讓功能可以一個一個加上去。</dd><dd>投資儀表板：股票 11 個模組、期貨 6 個模組</dd></div>
-<div><dt>設計規則</dt><dd>訂出清楚的規則，讓每個選擇都有意義。</dd><dd>友情破壞器：32 種卡牌、10 種國王技能、2 種模式</dd></div>
-<div><dt>測試與改善</dt><dd>找人實際使用，從回饋裡找出真正該改的地方。</dd><dd>友情破壞器：依試玩回饋更新到 v0.8.1</dd></div>
+<div><dt>設計規則</dt><dd>訂出清楚的規則，讓每個選擇都有意義。</dd><dd>友情破壞器：35 種卡牌、10 種國王技能、7 種職業</dd></div>
+<div><dt>測試與改善</dt><dd>找人實際使用，從回饋裡找出真正該改的地方。</dd><dd>友情破壞器：從試玩版 v0.8.1 一路改到 v2.16</dd></div>
 <div><dt>和 AI 協作開發</dt><dd>給 AI 明確的方向，檢查成果，不對就調整到能用為止。</dd><dd>這裡的每一件作品，包括這個網站</dd></div>
 </dl></div></section>
 
@@ -106,15 +106,17 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 </div><p class="note">畫面中的數據為測試資料，不是真實行情或資產。</p></div></section>
 
 <section class="band detail" data-view="game" hidden><div class="in"><a class="back" href="#work">← 回到作品</a>
-<div class="info"><div><h1 tabindex="-1">友情破壞器</h1><p>每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，想辦法找出別人的國王。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a></div>
-<dl><div><dt>人數</dt><dd>4～8 人局，單機可對戰 3～7 個 AI</dd></div><div><dt>模式</dt><dd>淘汰模式、生存模式</dd></div><div><dt>卡牌</dt><dd>基本 15 種、擴充 17 種，另有 10 種國王技能</dd></div><div><dt>AI</dt><dd>5 種難度，高難度會欺騙、推理國王位置</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器，手機需橫向</dd></div></dl></div>
-<img src="game-board.webp" width="1464" height="823" alt="四人對局的牌桌">
+<div class="info"><div><h1 tabindex="-1">友情破壞器</h1><p>每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，在守住自己國王的同時，想辦法打倒別人。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a></div>
+<dl><div><dt>人數</dt><dd>4～8 人局，單機可對戰 3～7 個 AI</dd></div><div><dt>模式</dt><dd>淘汰模式（有人出局就結算比分）、生存模式（活到最後的人獲勝）</dd></div><div><dt>卡牌</dt><dd>35 種卡牌、10 種國王技能，小兵可升級成 7 種職業</dd></div><div><dt>AI</dt><dd>5 種難度、10 種個性，高難度會騙牌、挑時機背叛，還會讀玩家的習慣</dd></div><div><dt>其他</dt><dd>3～5 分鐘新手教學、對局表情與貼圖、音效與音樂、局末統計</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器，手機需橫向</dd></div></dl></div>
+<img src="game-board.webp" width="1600" height="900" alt="四人對局的牌桌">
 <div class="shots">
-<figure><img src="game-king.webp" width="1464" height="823" loading="lazy" alt="從五顆相同的棋子中選一顆當國王"><figcaption>開局：選一顆棋子當國王</figcaption></figure>
-<figure><img src="game-shop.webp" width="1464" height="823" loading="lazy" alt="遊戲中的商店"><figcaption>商店：買了什麼，對手看不到</figcaption></figure>
-<figure><img src="game-codex.webp" width="1464" height="823" loading="lazy" alt="卡牌圖鑑"><figcaption>圖鑑：32 種卡牌一次看完</figcaption></figure>
-<figure><img src="game-title.webp" width="1464" height="823" loading="lazy" alt="主選單"><figcaption>主選單</figcaption></figure>
-</div><p class="note">試玩版 v0.8.1，仍在依玩家回饋調整。</p></div></section>
+<figure><img src="game-king.webp" width="1600" height="900" loading="lazy" alt="從五顆相同的棋子中選一顆當國王"><figcaption>開局：選一顆棋子當國王</figcaption></figure>
+<figure><img src="game-shop.webp" width="1600" height="900" loading="lazy" alt="遊戲中的商店"><figcaption>商店：買了什麼，對手看不到</figcaption></figure>
+<figure><img src="game-codex.webp" width="1600" height="900" loading="lazy" alt="卡牌圖鑑"><figcaption>圖鑑：35 種卡牌一次看完</figcaption></figure>
+<figure><img src="game-persona.webp" width="1600" height="900" loading="lazy" alt="AI 說明頁，列出 10 種個性"><figcaption>AI 個性：10 種打法，結算才揭曉</figcaption></figure>
+<figure><img src="game-result.webp" width="1600" height="900" loading="lazy" alt="一局結束後的計分表與稱號"><figcaption>結算：看誰贏，也看誰是全民公敵</figcaption></figure>
+<figure><img src="game-title.webp" width="1600" height="900" loading="lazy" alt="主選單"><figcaption>主選單</figcaption></figure>
+</div><p class="note">目前版本 v2.16（2026-12-25），持續依玩家回饋調整。</p></div></section>
 </main>
 <style>footer{padding:28px var(--pad);border-top:1px solid var(--line);font-size:14px;color:var(--soft)}</style>
 <footer><div class="in">© 2026 Attilas</div></footer>
