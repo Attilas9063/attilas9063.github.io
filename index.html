@@ -54,6 +54,7 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--lit);outline-offset:4px}
 </div></div>
 <div class="cat"><div><h2>遊戲</h2><p>從規則開始設計，再依玩家回饋一版一版改。</p></div><div class="list">
 <a class="card" href="#game"><div class="pic"><img src="game-board.webp" width="1600" height="900" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器</h3><p>藏好國王、結盟再背叛的卡牌桌遊，可以和朋友連線玩</p></div><span>看截圖與說明</span></div></a>
+<a class="card" href="#four-windows"><div class="pic"><img src="fw-title.webp" width="1600" height="900" alt="" style="object-position:center 60%"></div><div class="txt"><div><h3>四格心戰</h3><p>打聽、假裝、質疑，猜出對手四扇窗後面是誰</p></div><span>看截圖與說明</span></div></a>
 </div></div>
 </div></section>
 
@@ -65,8 +66,8 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--lit);outline-offset:4px}
 <section class="band sk" id="skills"><div class="in"><h2>我會做的事，和做過的證明</h2><dl>
 <div><dt>釐清需求</dt><dd>把「好麻煩」拆成具體要解決的問題，決定先做什麼、不做什麼。</dd><dd>投資儀表板：把自己管理投資的需求，整理成一套完整系統</dd></div>
 <div><dt>規劃系統架構</dt><dd>把大系統切成各自獨立的模組，讓功能可以一個一個加上去。</dd><dd>投資儀表板：股票 11 個模組、期貨 6 個模組</dd></div>
-<div><dt>設計規則</dt><dd>訂出清楚的規則，讓每個選擇都有意義。</dd><dd>友情破壞器：35 種卡牌、10 種國王技能、7 種職業</dd></div>
-<div><dt>測試與改善</dt><dd>找人實際使用，從回饋裡找出真正該改的地方。</dd><dd>友情破壞器：從試玩版 v0.8.1 一路改到 v2.16</dd></div>
+<div><dt>設計規則</dt><dd>訂出清楚的規則，讓每個選擇都有意義。</dd><dd>友情破壞器：37 種卡牌、10 種國王技能、7 種職業</dd></div>
+<div><dt>測試與改善</dt><dd>找人實際使用，從回饋裡找出真正該改的地方。</dd><dd>友情破壞器：從試玩版 v0.8.1 一路改到 v2.18</dd></div>
 <div><dt>和 AI 協作開發</dt><dd>給 AI 明確的方向，檢查成果，不對就調整到能用為止。</dd><dd>這裡的每一件作品，包括這個網站</dd></div>
 </dl></div></section>
 
@@ -95,7 +96,7 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 @media(max-width:820px){.info{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band detail" data-view="dashboard" hidden><div class="in"><a class="back" href="#work">← 回到作品</a>
-<div class="info"><div><h1 tabindex="-1">投資儀表板</h1><p>把股票、期貨和總體經濟指標集中在同一個系統，從記錄交易、查看損益到回測策略，不必在多個工具之間切換。</p><p>我負責：架構規劃、需求定義、測試與改善。</p><a class="btn line" href="https://github.com/Attilas9063/investment-dashboard" target="_blank" rel="noopener">看程式碼</a></div>
+<div class="info"><div><h1 tabindex="-1">投資儀表板</h1><p>把股票、期貨和總體經濟指標集中在同一個系統，從記錄交易、查看損益到回測策略，不必在多個工具之間切換。</p><p>我負責：架構規劃、需求定義、測試與改善。</p><div class="row acts"><a class="btn" href="#dashboard-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/investment-dashboard" target="_blank" rel="noopener">看程式碼</a></div></div>
 <dl><div><dt>股票</dt><dd>總覽、持股、交易、基本面、技術面、市場總覽、資金異動、資產水位、資金成分、觀察清單、到價提醒</dd></div><div><dt>期貨</dt><dd>回測、警示、牛熊判斷、交易紀錄、持有部位、損益統計</dd></div><div><dt>其他</dt><dd>總經指標、新聞、Discord 到價通知、深色與淺色介面</dd></div></dl></div>
 <img src="market.webp" width="1800" height="841" alt="市場總覽，顯示台股與美股指數和走勢對比圖">
 <div class="shots">
@@ -105,18 +106,93 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 <figure><img src="macro.webp" width="1200" height="684" loading="lazy" alt="總經指標頁"><figcaption>總經指標：VIX、美債利率、黃金、原油</figcaption></figure>
 </div><p class="note">畫面中的數據為測試資料，不是真實行情或資產。</p></div></section>
 
+<style>
+.acts{margin-top:24px}.acts .btn{margin-top:0!important}
+.lead{max-width:42em;margin:16px 0 clamp(32px,4vw,56px)!important;color:#c9c9c6}
+.think section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px clamp(28px,5vw,88px);padding:clamp(24px,3vw,40px) 0;border-top:1px solid var(--line)}
+.think h2{font-size:clamp(18px,1.7vw,22px);font-weight:500;line-height:1.5}.think .day{color:var(--soft);font-size:14px;margin-top:4px}.think section div+div p{max-width:40em;color:#c9c9c6}.think section div+div p+p{margin-top:14px}
+@media(max-width:820px){.think section{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band detail" data-view="dashboard-notes" hidden><div class="in"><a class="back" href="#dashboard">← 回到投資儀表板</a>
+<h1 tabindex="-1">投資儀表板的設計思路</h1>
+<p class="lead">整理自開發期間的 29 份工作日誌，2026 年 5 月 18 日到 28 日。這裡記錄的是我遇到什麼問題、怎麼決定，以及後來為什麼又改掉。</p>
+<div class="think">
+<section><div><h2>為什麼重做</h2><p class="day">5 月 18 日</p></div><div><p>在這之前，我已經和 AI 一起做過一個類似的系統。東西越做越大，一次要給 AI 看的內容太多，它開始處理不了，最後連檔案都遺失了。</p><p>所以這次重新開始，我決定連開發方式也一起改。</p></div></section>
+<section><div><h2>先講好怎麼合作</h2><p class="day">5 月 18 日</p></div><div><p>我不寫程式，所以先把分工定清楚：架構概念、功能體驗和改善由我負責，寫程式、建立檔案和提出執行計畫交給 AI。</p><p>每次動手前，AI 要先說明打算怎麼做，我確認後才執行。每次改完，都要留下一份工作日誌，寫清楚做了什麼、改了哪些檔案、還有什麼問題。</p></div></section>
+<section><div><h2>把大系統切小</h2><p class="day">5 月 18 日</p></div><div><p>新版本採用模組化：一個功能就是一組獨立的檔案。要加新功能，就加新的檔案，再到選單登記一下，其他部分不用動。</p><p>修改時也一樣，只動需要改的部分，不連帶動到其他檔案。</p><p>舊版驗證過的功能邏輯沒有丟掉，而是搬進新的架構裡。資料也從瀏覽器移到自己電腦上的檔案，關掉瀏覽器不會不見。</p></div></section>
+<section><div><h2>日誌太多，下一個 AI 怎麼接手</h2><p class="day">5 月 18 日</p></div><div><p>日誌解決了一個問題，又帶來另一個：以後可能累積上百份，新的 AI 不可能全部讀完。</p><p>我把紀錄分成兩層。詳細日誌留著當歷史，另外維護一份「現況摘要」，永遠只寫系統現在的樣子。交接時，看摘要和最新一份日誌就能開始工作。</p></div></section>
+<section><div><h2>想做 AI 分析，後來喊停</h2><p class="day">5 月 18 日</p></div><div><p>我原本規劃了四個階段，想讓 AI 讀取持股、基本面和投資策略，再整理出分析。第一階段的資料夾架構也已經建好。</p><p>真的往下討論才發現，買賣條件很難寫到 AI 可以照著執行的程度。策略沒定案，基本面資料該有哪些欄位也定不下來。</p><p>所以我把後面的階段一起暫緩，先回頭把系統本身做好用。</p></div></section>
+<section><div><h2>讓股價自己更新</h2><p class="day">5 月 19 日</p></div><div><p>一開始要自己按按鈕更新股價，而且常常抓不到。後來改由系統在背後抓取，再加上每天自動更新。</p><p>時間也調整過。原本每天下午四點更新一次，後來改成早上六點和下午三點，分別配合美股和台股收盤，另外每次開啟系統時也更新一次。</p></div></section>
+<section><div><h2>帳面賺的，不等於拿得到的</h2><p class="day">5 月 21 日至 22 日</p></div><div><p>未實現損益如果只算現在的市值，會比真正賣掉後拿到的多。所以我把賣出的手續費和稅先扣掉，而且用沒有折扣的費率估算，寧可保守，再和券商顯示的數字核對。</p><p>改完持股頁後，發現總覽頁的數字對不起來，因為兩邊算法不同，於是統一成同一種。</p><p>美股還有匯率的問題。如果成本跟著現在的匯率跑，過去的買進成本會每天變動。所以改成記住買進當下的匯率，成本就固定下來。</p></div></section>
+<section><div><h2>功能變多，畫面要重新整理</h2><p class="day">5 月 19 日至 26 日</p></div><div><p>訊息原本固定顯示在畫面右側，後來改成獨立的通知頁，需要時再看。</p><p>功能越加越多，於是把側邊欄簡化成股票、期貨等幾個入口，點進去再用卡片選功能。</p><p>期貨功能的程式也照一開始的模組化原則，拆成四個獨立的部分。</p></div></section>
+<section><div><h2>資料會過期</h2><p class="day">5 月 26 日</p></div><div><p>期貨回測和警示原本讀取事先下載好的歷史價格檔。檔案不會自己更新，時間一久，判斷就會用到舊資料。</p><p>後來改成優先抓最新資料，抓不到時才退回使用檔案，兩邊都保留。</p></div></section>
+<section><div><h2>拿不到的資料，就找替代的</h2><p class="day">5 月 26 日</p></div><div><p>做總體經濟指標時，有些市場情緒指標沒有免費的來源，有些要逐一查詢五百支股票才算得出來。我決定先不做，改用容易取得的 VIX 恐慌指數代替。</p></div></section>
+<section><div><h2>目前知道的限制</h2><p class="day">5 月 28 日</p></div><div><p>期貨的即時報價是用現股價格當參考，不是真正的期貨報價。新聞來源也還沒有逐一驗證。</p><p>這些都記在最後一份日誌裡，留到之後處理。</p></div></section>
+</div><div class="row acts"><a class="btn" href="#dashboard">回到投資儀表板</a></div></div></section>
+
 <section class="band detail" data-view="game" hidden><div class="in"><a class="back" href="#work">← 回到作品</a>
-<div class="info"><div><h1 tabindex="-1">友情破壞器</h1><p>每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，在守住自己國王的同時，想辦法打倒別人。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a></div>
-<dl><div><dt>人數</dt><dd>4～8 人局</dd></div><div><dt>玩法</dt><dd>開房間後把連結傳給朋友就能連線對戰，空位由 AI 補上；也可以單機對戰 AI</dd></div><div><dt>模式</dt><dd>淘汰模式（有人出局就結算比分）、生存模式（活到最後的人獲勝）</dd></div><div><dt>卡牌</dt><dd>35 種卡牌、10 種國王技能，小兵可升級成 7 種職業</dd></div><div><dt>AI</dt><dd>5 種難度、10 種個性，高難度會騙牌、挑時機背叛，還會讀玩家的習慣</dd></div><div><dt>其他</dt><dd>3～5 分鐘新手教學、對局表情與貼圖、音效與音樂、局末統計</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器，手機需橫向</dd></div></dl></div>
+<div class="info"><div><h1 tabindex="-1">友情破壞器</h1><p>每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，在守住自己國王的同時，想辦法打倒別人。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a><a class="btn line" href="#game-notes">設計思路</a></div></div>
+<dl><div><dt>人數</dt><dd>4～8 人局</dd></div><div><dt>玩法</dt><dd>開房間後把連結傳給朋友就能連線對戰，空位由 AI 補上；也可以單機對戰 AI</dd></div><div><dt>模式</dt><dd>淘汰模式（有人出局就結算比分）、生存模式（活到最後的人獲勝）</dd></div><div><dt>卡牌</dt><dd>37 種卡牌、10 種國王技能，小兵可升級成 7 種職業</dd></div><div><dt>AI</dt><dd>5 種難度、10 種個性，高難度會騙牌、挑時機背叛，還會讀玩家的習慣</dd></div><div><dt>其他</dt><dd>3～5 分鐘新手教學、對局表情與貼圖、音效與音樂、局末統計、最近 10 場對局紀錄</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器，手機需橫向</dd></div></dl></div>
 <img src="game-board.webp" width="1600" height="900" alt="四人對局的牌桌">
 <div class="shots">
 <figure><img src="game-king.webp" width="1600" height="900" loading="lazy" alt="從五顆相同的棋子中選一顆當國王"><figcaption>開局：選一顆棋子當國王</figcaption></figure>
 <figure><img src="game-shop.webp" width="1600" height="900" loading="lazy" alt="遊戲中的商店"><figcaption>商店：買了什麼，對手看不到</figcaption></figure>
-<figure><img src="game-codex.webp" width="1600" height="900" loading="lazy" alt="卡牌圖鑑"><figcaption>圖鑑：35 種卡牌一次看完</figcaption></figure>
+<figure><img src="game-codex.webp" width="1600" height="900" loading="lazy" alt="卡牌圖鑑"><figcaption>圖鑑：37 種卡牌一次看完</figcaption></figure>
 <figure><img src="game-persona.webp" width="1600" height="900" loading="lazy" alt="AI 說明頁，列出 10 種個性"><figcaption>AI 個性：10 種打法，結算才揭曉</figcaption></figure>
 <figure><img src="game-result.webp" width="1600" height="900" loading="lazy" alt="一局結束後的計分表與稱號"><figcaption>結算：看誰贏，也看誰是全民公敵</figcaption></figure>
 <figure><img src="game-title.webp" width="1600" height="900" loading="lazy" alt="主選單"><figcaption>主選單</figcaption></figure>
-</div><p class="note">目前版本 v2.16（2026-12-25），持續依玩家回饋調整。</p></div></section>
+</div><p class="note">目前版本 v2.18（2026-12-25），持續依玩家回饋調整。</p></div></section>
+<style>
+.cmp{border-collapse:collapse;margin-top:20px;width:100%;max-width:30em}.cmp caption{text-align:left;color:var(--soft);font-size:14px;margin-bottom:8px}.cmp th,.cmp td{text-align:left;padding:9px 0;border-top:1px solid var(--line);font-weight:400;color:#c9c9c6}.cmp th{color:var(--soft);font-size:14px}.cmp th:last-child,.cmp td:last-child{text-align:right;font-variant-numeric:tabular-nums}.cmp+p{margin-top:24px}.cmp .hit td{color:#fff;font-weight:700}
+</style>
+<section class="band detail" data-view="game-notes" hidden><div class="in"><a class="back" href="#game">← 回到友情破壞器</a>
+<h1 tabindex="-1">友情破壞器的設計思路</h1>
+<p class="lead">整理自這款遊戲的規則書、製作書和改版紀錄，2026 年 12 月 13 日到 25 日。設計和決定由我負責，AI 協助寫程式、跑測試和分析。</p>
+<div class="think">
+<section><div><h2>想做什麼樣的遊戲</h2><p class="day">定位</p></div><div><p>可以一邊聊天一邊玩，不考驗反應和操作。朋友一起玩時以搞笑為主，自己玩時以策略為主。</p><p>我認為最好笑的時刻是：合作之後又背叛、騙術和吹牛，還有搗亂。</p></div></section>
+<section><div><h2>先把規則寫出來</h2><p class="day">12 月 13 日</p></div><div><p>一開始先寫規則草案，一天內從第一版改到 v2.5。例如原本有行動點，後來取消，改成每回合抽 2 張牌、攻擊 2 次。</p></div></section>
+<section><div><h2>分階段做，也先寫好不做什麼</h2><p class="day">12 月 13 日至 14 日</p></div><div><p>我把製作分成四個階段：單機、連線、擴充牌組、8 人與新模式。每個階段都寫明範圍、完成標準，以及這次不做什麼。第一階段就先排除了連線、教學和音效。</p><p>規則和畫面從一開始就分開寫，所以做連線版時，規則可以直接搬過去用。電腦玩家也只能看到它該知道的資訊，不能偷看別人的國王和手牌。</p></div></section>
+<section><div><h2>一局打了兩個小時</h2><p class="day">12 月 14 日</p></div><div><p>8 人生存模式做好後，我實際玩了一局，花了大約兩個小時。</p><p>讓電腦互相對打後，找到了原因：拖得很長的對局裡，約 83% 的攻擊都被擋下來，少數對局甚至打到 1,500 回合。我先加上輪數上限，再回頭處理規則本身。</p></div></section>
+<section><div><h2>怎麼讓一局變短</h2><p class="day">12 月 24 日</p></div><div><p>我列出幾種做法，一次只改一項，各跑 300 局來比較。結果只刪掉 10 種牌，對局反而更長。</p><p>真正有效的是「攻擊被擋下時，防守的人不再補抽一張牌」，平均回合數從 105 降到 40。</p><table class="cmp"><caption>4 人淘汰模式、基本牌組的平均回合數，每種各 300 局</caption><thead><tr><th>改了什麼</th><th>回合</th></tr></thead><tbody><tr><td>原本的規則</td><td>105</td></tr><tr><td>只刪 10 種牌</td><td>127</td></tr><tr><td>只限制棋子最多 5 顆</td><td>88</td></tr><tr class="hit"><td>只改「擋下不補抽」</td><td>40</td></tr></tbody></table></div></section>
+<section><div><h2>拿掉之後，發現少了樂趣</h2><p class="day">12 月 24 日至 25 日</p></div><div><p>精簡測試版一度停用國王技能。和朋友連線試玩後，發現少了它就不好玩，下一版便加了回來。</p><p>另一方面，招募卡和招募按鈕的效果、名字都一樣，重複又容易搞混，所以刪掉卡片，只留按鈕。</p></div></section>
+<section><div><h2>給輸的人一條活路</h2><p class="day">12 月 25 日</p></div><div><p>決鬥改成骰骰子，輸的人失去一半棋子。骰子已經夠刺激了，所以要失去哪幾顆，由輸的人自己選。</p><p>一開始遇到奇數是無條件捨去，結果只剩 1 顆棋子的人可以毫無風險地找人決鬥，於是改成無條件進位。</p></div></section>
+<section><div><h2>有些問題，不該用規則解決</h2><p class="day">12 月 25 日</p></div><div><p>大家聯手圍攻一個人，他很快就會出局。我測試過「一輪最多掉 3 顆」的保護規則，結果 8 人局從 19 回合拖到 28 回合，被圍攻的人還是一樣在第 3 輪出局。</p><p>所以我沒有採用。被圍攻時該怎麼辦，留給玩家自己用結盟和絕交去解決。</p></div></section>
+<section><div><h2>電腦對手要有趣，不是要最強</h2><p class="day">12 月 25 日</p></div><div><p>原本的電腦對手太容易被看透，所以重做了一批：有 10 種個性，會騙牌、會挑時機背叛，結算時才揭曉是哪一種。最高難度的打法，是讓它自己對打約 4.5 萬場練出來的。</p><p>我也讓它學著讀玩家的習慣。測試後發現，它猜國王的位置並沒有明顯變準，但會記得上一局的你，也會嗆聲。目前帶來的氣氛大於強度。</p><p>強度我決定先停在這裡。練得太強沒有意思，重點是玩家覺得好不好玩。</p></div></section>
+<section><div><h2>AI 的建議，不是每個都照做</h2><p class="day">12 月 25 日</p></div><div><p>設計手雷這張牌時，AI 建議使用它不算攻擊次數。我沒有採用，因為不算的話，大家會瘋狂買手雷。</p><p>收集回饋時也討論過試玩問卷。我認為只問「好不好玩」太粗，問不出細節就乾脆不要，改成自動保留最近 10 場的對局紀錄。</p></div></section>
+<section><div><h2>讓進攻有回報</h2><p class="day">12 月 25 日</p></div><div><p>每輪固定收入從 2 金幣降到 1 金幣，打掉小兵得 1 金幣、打掉國王得 2 金幣。這樣大家會更想出手，也更想找出國王。</p><p>先比較過再上線：4 人淘汰模式的平均長度，從 15.2 回合降到 14.3 回合。</p></div></section>
+<section><div><h2>還在觀察的地方</h2><p class="day">目前</p></div><div><p>防守仍然比進攻強，生存模式也還是偏長。</p><p>上面的數據都來自電腦對打，只能看出平衡，看不出好不好玩。接下來要靠真人試玩，觀察大家在哪裡笑、在哪裡卡住、會不會想再來一局。</p></div></section>
+</div><div class="row acts"><a class="btn" href="#game">回到友情破壞器</a></div></div></section>
+
+<section class="band detail" data-view="four-windows" hidden><div class="in"><a class="back" href="#work">← 回到作品</a>
+<div class="info"><div><h1 tabindex="-1">四格心戰</h1><p>兩個人各選四個角色，住進自己公寓的四扇窗。你可以用角色的能力打聽對方，也可以假裝自己有某個角色，但對方可能會質疑你。先猜出對手每扇窗後面是誰，就獲勝。</p><p>我負責：遊戲構想、角色能力設計、玩法取捨、試玩調整。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/four-windows/" target="_blank" rel="noopener">開始玩</a><a class="btn line" href="#four-windows-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/four-windows" target="_blank" rel="noopener">看程式碼</a></div></div>
+<dl><div><dt>人數</dt><dd>2 人，可以對電腦，也可以把連結傳給朋友連線對戰</dd></div><div><dt>角色</dt><dd>12 個角色、4 種顏色：猜角色、猜位置、防角色、防位置</dd></div><div><dt>對手</dt><dd>3 種個性的電腦：老實人、愛唬人、多疑鬼</dd></div><div><dt>輔助</dt><dd>推理筆記會自動記下確定的線索，新手教學約 2 分鐘</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器</dd></div></dl></div>
+<img src="fw-play.webp" width="1600" height="900" alt="對局畫面，左邊是對手的四扇窗，右邊是推理筆記">
+<div class="shots">
+<figure><img src="fw-setup.webp" width="1600" height="900" loading="lazy" alt="選擇對手與角色的畫面"><figcaption>開局：選對手，再選四個角色住進公寓</figcaption></figure>
+<figure><img src="fw-doubt.webp" width="1600" height="900" loading="lazy" alt="選擇相信或質疑對手"><figcaption>對手說他有這個角色，你信嗎？</figcaption></figure>
+<figure><img src="fw-codex.webp" width="1600" height="900" loading="lazy" alt="角色圖鑑"><figcaption>圖鑑：12 個角色的能力</figcaption></figure>
+<figure><img src="fw-tutorial.webp" width="1600" height="900" loading="lazy" alt="新手教學畫面"><figcaption>新手教學</figcaption></figure>
+<figure><img src="fw-over.webp" width="1600" height="900" loading="lazy" alt="對局結束的畫面"><figcaption>結算：打開窗簾看答案</figcaption></figure>
+<figure><img src="fw-title.webp" width="1600" height="900" loading="lazy" alt="主選單"><figcaption>主選單</figcaption></figure>
+</div><p class="note">目前版本 v0.3.0 測試版（2026-12-26）。</p></div></section>
+<section class="band detail" data-view="four-windows-notes" hidden><div class="in"><a class="back" href="#four-windows">← 回到四格心戰</a>
+<h1 tabindex="-1">四格心戰的設計思路</h1>
+<p class="lead">整理自這款遊戲的設計歷程，從第一個點子到 v0.3.0，主要討論都在 2026 年 12 月 26 日。構想、角色設計和取捨由我決定，AI 協助提案、寫程式和製作美術音樂。</p>
+<div class="think">
+<section><div><h2>先守住規模</h2><p class="day">起點</p></div><div><p>在這之前，我構想過地下城和圖紙戰棋，兩個都越談越大，思路也亂了。所以我決定先全部暫停，重新開始。</p><p>新企劃先定三個條件：一句話講得完、只有一個核心玩法、一個人做得完。</p></div></section>
+<section><div><h2>第一個點子：複雜版剪刀石頭布</h2><p class="day">放棄</p></div><div><p>我想要機制簡單，又能自由搭配。所以設計成角色、技能、裝備各 3 種，組成 27 種搭配，排成一圈比相剋。</p><p>驗算後，每種搭配都是 9 勝、9 敗、9 平，很公平。但沒有人記得住 27 種的順序，每種又一樣強，等於純猜拳。</p><p>AI 改成三層各自猜拳，勝負變得好懂，我卻覺得變成在算牌，不好玩了。公平和好懂，不等於好玩。</p></div></section>
+<section><div><h2>把「賭的感覺」變成比例</h2><p class="day">關鍵轉折</p></div><div><p>我要的是賭的感覺，因為博弈心理是遊戲很重要的一環。接下來的撲克版提案我也放棄了，於是先停止提案，把「賭」拆成四種感覺，由我定出比例。</p><table class="cmp"><caption>我想要的「賭的感覺」</caption><tbody><tr class="hit"><td>猜人心</td><td>70%</td></tr><tr><td>開獎的刺激</td><td>15%</td></tr><tr><td>貪心</td><td>10%</td></tr><tr><td>以小搏大</td><td>5%</td></tr></tbody></table><p>這是整個設計的標準。之後每個改動都能拿來比對：有沒有讓「猜人心」更強？</p></div></section>
+<section><div><h2>從 1A2B 找到方向</h2><p class="day">成為基礎</p></div><div><p>接著我想到 1A2B，再加上猜人心。原本的 1A2B 是跟數字玩，加上說謊和抓謊，才變成跟人玩。</p><p>我提出的核心要求是：猜別人的同時，也要防住自己被猜到，兩邊都要有手段可以用。而且不能玩兩三次就膩，要稍微複雜一點，但不要太複雜。</p></div></section>
+<section><div><h2>藏的東西，就是能力</h2><p class="day">核心成立</p></div><div><p>依照這些要求，AI 提出一條核心規則：你藏起來的角色，就是你能用的能力。用得越多越強，也越容易被看穿。</p><p>我覺得有意思，決定用它當核心。祕密和工具合成同一樣東西，規則變少，選擇卻變難；猜中對手，也會讓他失去那個能力。</p></div></section>
+<section><div><h2>十二個角色、四種顏色</h2><p class="day">我的設計</p></div><div><p>第一版有 10 個角色，我發現幾乎都在猜「是誰」，少了猜「在哪裡」的能力。於是我要求依功能平均分配，讓每種進攻都有對應的防守。</p><p>最後由我重新設計成 12 個角色、四種顏色：紅色猜角色、黃色猜位置、藍色防角色、綠色防位置。玩家可以先知道顏色，再知道是誰，最後鎖定位置，一步步逼近。</p><p>其中警察最特別：對方打聽位置時，自己也要回答同一題，所以提問也有風險。</p><p>每人只能帶 4 個角色，不可能全部防住，組隊時就要賭對方會怎麼打。</p></div></section>
+<section><div><h2>可以假裝，也可以質疑</h2><p class="day">規則</p></div><div><p>沒有假裝，遊戲就只剩推理。所以就算沒有某個角色，也能宣告使用他的能力，只要對方相信，就完全生效。</p><p>對方也可以質疑。抓到了，說謊的人翻開一格；冤枉了，換質疑的人翻開一格。每個動作都有代價，亂猜和亂質疑都不划算。</p></div></section>
+<section><div><h2>先不加的東西</h2><p class="day">取捨</p></div><div><p>我想過角色加位置會不會太好猜，要不要再加第三個條件，也討論出一套裝備的設計。最後決定先不加，只留角色和位置，先用簡單的版本測試。</p><p>多人對戰也一樣。兩個人還沒調到好玩之前，加人只會放大問題。</p></div></section>
+<section><div><h2>電腦對手用個性，不用難度</h2><p class="day">單人模式</p></div><div><p>對電腦玩，也要有猜人心的感覺。所以對手分成老實人、愛唬人、多疑鬼，摸透他的脾氣就是玩法的一部分。</p><p>電腦只用它合法知道的線索來推理，不會偷看你的角色。</p></div></section>
+<section><div><h2>推理留給玩家，記憶交給畫面</h2><p class="day">試玩後</p></div><div><p>我自己玩過第一版，覺得很不錯，但也很困難，要推理又要記憶。</p><p>推理是樂趣，要留著；記憶只是負擔。所以畫面會列出對手用過哪些能力、哪些已經證實真假，推理筆記也會自動記下確定的線索。</p></div></section>
+<section><div><h2>四格變成四扇窗</h2><p class="day">畫面</p></div><div><p>原本的畫面太醜，我要求重做，並加上背景音樂。主題採用 AI 提出的公寓窗戶：窗簾拉上是蓋著，拉開是翻開，釘上木板是出局，規則狀態一眼就懂。</p><p>新手教學一頁只教一件事，再帶你用四個基本角色，對上很少騙人的老實人。</p></div></section>
+<section><div><h2>讓朋友可以一起玩</h2><p class="day">連線</p></div><div><p>猜人心，跟真人玩才最明顯，所以接著做雙人連線。把連結傳給朋友就能開打，還有 8 句固定的喊話可以互相放話，例如「你在騙我吧」。</p></div></section>
+<section><div><h2>還在調整的地方</h2><p class="day">目前</p></div><div><p>猜錯的代價可能太重：對方會偷看你一格，下一回合就能直接猜中。這條還沒決定怎麼改。</p><p>目前推理的份量也比猜人心重，和我要的 70% 還有落差。電腦互打 3,600 局，一局大約 8 輪，角色強弱差距不大，但真人的感受還要靠試玩確認。</p></div></section>
+</div><div class="row acts"><a class="btn" href="#four-windows">回到四格心戰</a></div></div></section>
 </main>
 <style>footer{padding:28px var(--pad);border-top:1px solid var(--line);font-size:14px;color:var(--soft)}</style>
 <footer><div class="in">© 2026 Attilas</div></footer>
