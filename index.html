@@ -83,33 +83,37 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 .pick a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;background:#0a0a0bcc;box-shadow:inset 0 0 0 1px #37373a;color:#c9c9c6;text-decoration:none;transition:background .25s,color .25s,box-shadow .25s}
 .pick a.go::after{content:"→";margin-left:6px}.pick a.on{background:#1d1d20;color:var(--ink);box-shadow:inset 0 0 0 1px #8a8885}
 .intro .hero .pick .row{animation-delay:1.8s}
-@media(max-width:480px){.pick a{padding:0 11px}}
+@media(max-width:1240px){.pick a{padding:0 12px}}@media(max-width:480px){.pick .row{display:grid;grid-template-columns:1fr 1fr}.pick a{justify-content:center}}
 </style>
 <section class="hero" id="home"><canvas id="field" aria-hidden="true"></canvas>
 <div><h1>想到什麼就動手做<br>將創意付諸實行是我的專長</h1>
 <p>我是 Attilas，擅長將一個虛無飄渺的創意與構想，藉由規劃、架構、取捨、討論與測試，變成實際可以看見的作品。</p>
 <div class="row"><a class="btn" href="#work">看作品</a><a class="btn line" href="#contact">聯絡我</a></div></div>
-<div class="pick" id="pick"><div class="row"><a href="#dashboard">投資儀表板</a><a href="#game">友情破壞器</a><a href="#four-windows">四格心戰</a></div></div></section>
+<div class="pick" id="pick"><div class="row"><a href="#dashboard">投資儀表板</a><a href="#puzzle">環境拼圖</a><a href="#game">友情破壞器</a><a href="#four-windows">四格心戰</a></div></div></section>
 
 <style>
-.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px clamp(24px,4vw,72px)}.cat+.cat{margin-top:clamp(44px,min(6vw,11vh),88px)}.cat>div>p{color:var(--soft);margin-top:10px}
-.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.kinds{display:flex;flex-wrap:wrap;align-items:center;gap:14px clamp(20px,3vw,40px);margin-bottom:clamp(20px,2.4vw,32px)}.kinds .tabs{display:flex;gap:8px}
+.tabs button{min-height:44px;padding:0 16px;border:0;border-radius:4px;background:none;box-shadow:inset 0 0 0 1px #37373a;color:#c9c9c6;font:inherit;cursor:pointer;transition:background .2s,color .2s}.tabs button:hover{background:#1d1d20;color:var(--ink)}.tabs button:focus-visible{outline:2px solid var(--lit);outline-offset:3px}
+.tabs button[aria-pressed=true]{background:var(--lit);box-shadow:none;color:#0a0a0b;font-weight:500}
+.kinds p{color:var(--soft)}.kinds p:empty{display:none}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.2vw,28px)}.list .card{display:flex;flex-direction:column}.list .txt{flex:1;align-content:space-between}
+.txt small{margin-left:10px;font-size:13px;font-weight:400;color:var(--soft)}
 .card{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:border-color .25s}.card{position:relative;box-shadow:0 3px 0 #161618;transition:border-color .25s,transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s cubic-bezier(.2,.7,.2,1)}
 .card::after{content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(90deg,#c4c2be00,#efece6 72%,#8a8885);opacity:0;transition:opacity .35s}
 .card:focus-visible,.card:active{border-color:#4a4a4d;transform:translateY(-7px);box-shadow:0 10px 0 #1b1b1e,0 30px 44px #000}.card:focus-visible::after,.card:active::after{opacity:1}
 @media(hover:hover){.card:hover{border-color:#4a4a4d;transform:translateY(-7px);box-shadow:0 10px 0 #1b1b1e,0 30px 44px #000}.card:hover::after{opacity:1}}
-.pic{overflow:hidden;border-bottom:1px solid var(--line)}.pic img{width:100%;aspect-ratio:16/8;height:auto;object-fit:cover;object-position:left top;filter:brightness(.88);transition:transform .5s,filter .3s}.card:hover img{transform:scale(1.02);filter:none}
+.pic{overflow:hidden;border-bottom:1px solid var(--line)}.pic img{width:100%;aspect-ratio:1800/841;height:auto;object-fit:cover;object-position:left top;filter:brightness(.88);transition:transform .5s,filter .3s}.card:hover img{transform:scale(1.02);filter:none}
 .txt{display:flex;flex-wrap:wrap;align-items:end;gap:12px 32px;padding:clamp(18px,2.4vw,32px)}.txt div{flex:1 1 260px}.txt p{color:var(--soft);margin-top:6px}.txt span{color:var(--lit);border-bottom:1px solid #6a6a6d}
-@media(max-width:820px){.cat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.list{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.kinds .tabs{width:100%}.tabs button{flex:1 1 auto;padding:0 8px}}
 </style>
 <section class="band" id="work"><div class="in">
-<div class="cat"><div><h2>系統</h2><p>把散落各處的資料和流程，收進同一個地方。</p></div><div class="list">
-<a class="card" href="#dashboard"><div class="pic"><img src="market.webp" width="1800" height="841" alt="" style="aspect-ratio:1800/841"></div><div class="txt"><div><h3>投資儀表板</h3><p>股票、期貨與總經指標的整合管理系統</p></div><span>看截圖與說明</span></div></a>
-</div></div>
-<div class="cat"><div><h2>遊戲</h2><p>從規則開始設計，再依玩家回饋一版一版改。</p></div><div class="list">
-<a class="card" href="#game"><div class="pic"><img src="game-board.webp" width="1600" height="900" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器</h3><p>藏好國王、結盟再背叛的卡牌桌遊，可以和朋友連線玩</p></div><span>看截圖與說明</span></div></a>
-<a class="card" href="#four-windows"><div class="pic"><img src="fw-title.webp" width="1600" height="900" alt="" style="object-position:center 60%"></div><div class="txt"><div><h3>四格心戰</h3><p>打聽、假裝、質疑，猜出對手四扇窗後面是誰</p></div><span>看截圖與說明</span></div></a>
-</div></div>
+<div class="kinds"><h2>作品</h2><div class="tabs" role="group" aria-label="作品分類"><button type="button" aria-pressed="true" data-about="">全部</button><button type="button" aria-pressed="false" data-about="把散落各處的資料和流程，收進同一個地方。">系統</button><button type="button" aria-pressed="false" data-about="把每天重複的小麻煩，變成按一下就好。">小工具</button><button type="button" aria-pressed="false" data-about="從規則開始設計，再依玩家回饋一版一版改。">遊戲</button></div><p aria-live="polite"></p></div>
+<div class="list">
+<a class="card" data-kind="系統" href="#dashboard"><div class="pic"><img src="market.webp" width="1800" height="841" alt=""></div><div class="txt"><div><h3>投資儀表板<small>系統</small></h3><p>股票、期貨與總經指標的整合管理系統</p></div><span>看截圖與說明</span></div></a>
+<a class="card" data-kind="小工具" href="#puzzle"><div class="pic"><img src="puzzle-home.webp" width="1600" height="900" alt="" style="object-position:center 40%"></div><div class="txt"><div><h3>環境拼圖<small>小工具</small></h3><p>不懂程式的人，也能自己安排工作環境，一鍵全部打開</p></div><span>看截圖與說明</span></div></a>
+<a class="card" data-kind="遊戲" href="#game"><div class="pic"><img src="game-board.webp" width="1600" height="900" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器<small>遊戲</small></h3><p>藏好國王、結盟再背叛的卡牌桌遊，可以和朋友連線玩</p></div><span>看截圖與說明</span></div></a>
+<a class="card" data-kind="遊戲" href="#four-windows"><div class="pic"><img src="fw-title.webp" width="1600" height="900" alt="" style="object-position:center 60%"></div><div class="txt"><div><h3>四格心戰<small>遊戲</small></h3><p>打聽、假裝、質疑，猜出對手四扇窗後面是誰</p></div><span>看截圖與說明</span></div></a>
+</div>
 </div></section>
 
 <style>
@@ -118,7 +122,7 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 @media(max-width:820px){.sk dl>div{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band sk" id="skills"><div class="in"><h2>我會做的事，和做過的證明</h2><dl>
-<div><dt>釐清需求</dt><dd>把「好麻煩」拆成具體要解決的問題，決定先做什麼、不做什麼。</dd><dd>投資儀表板：把自己管理投資的需求，整理成一套完整系統</dd></div>
+<div><dt>釐清需求</dt><dd>把「好麻煩」拆成具體要解決的問題，決定先做什麼、不做什麼。</dd><dd>投資儀表板：把自己管理投資的需求，整理成一套完整系統<br>環境拼圖：每天重開網站、重排視窗的麻煩，變成拼一次就好</dd></div>
 <div><dt>規劃系統架構</dt><dd>把大系統切成各自獨立的模組，讓功能可以一個一個加上去。</dd><dd>投資儀表板：股票 11 個模組、期貨 6 個模組</dd></div>
 <div><dt>設計規則</dt><dd>訂出清楚的規則，讓每個選擇都有意義。</dd><dd>友情破壞器：37 種卡牌、10 種國王技能、7 種職業<br>四格心戰：先把「賭的感覺」拆成比例，再用它決定每個取捨</dd></div>
 <div><dt>測試與改善</dt><dd>找人實際使用，從回饋裡找出真正該改的地方。</dd><dd>友情破壞器：從試玩版 v0.8.1 一路改到 v2.18</dd></div>
@@ -192,6 +196,37 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 <section><div><h2>拿不到的資料，就找替代的</h2><p class="day">5 月 26 日</p></div><div><p>做總體經濟指標時，有些市場情緒指標沒有免費的來源，有些要逐一查詢五百支股票才算得出來。我決定先不做，改用容易取得的 VIX 恐慌指數代替。</p></div></section>
 <section><div><h2>目前知道的限制</h2><p class="day">5 月 28 日</p></div><div><p>期貨的即時報價是用現股價格當參考，不是真正的期貨報價。新聞來源也還沒有逐一驗證。</p><p>這些都記在最後一份日誌裡，留到之後處理。</p></div></section>
 </div><div class="row acts"><a class="btn" href="#dashboard">回到投資儀表板</a></div></div></section>
+
+<section class="band detail" data-view="puzzle" hidden><div class="ban"><img src="puzzle-top.webp" alt="" style="object-position:center 40%"><div class="cap"><div class="in"><a class="back" href="#work">← 回到作品</a><h1 tabindex="-1">環境拼圖</h1></div></div></div><div class="in">
+<div class="info"><div><p style="margin-top:0">讓不懂程式的人，也能自己安排工作環境，簡單又好用。把常用的網站和程式當成積木，拼進螢幕的格子裡，之後一次全部打開，排在你要的位置。</p><p>我負責：題目構想、操作流程、功能取捨、實際試用。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/workspace-puzzle/" target="_blank" rel="noopener">開始用</a><a class="btn line" href="#puzzle-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/workspace-puzzle" target="_blank" rel="noopener">看程式碼</a></div></div>
+<dl><div><dt>怎麼拼</dt><dd>選螢幕怎麼分，再把積木拖進格子，或點一下就放進去</dd></div><div><dt>積木</dt><dd>內建 13 個網站、6 個程式，也能自己做一塊</dd></div><div><dt>打開方式</dt><dd>在桌面放按鈕、開機後自動打開，或在網頁直接打開</dd></div><div><dt>外觀</dt><dd>三種風格、亮色與暗色、中文與英文</dd></div><div><dt>隱私</dt><dd>不用帳號，排法只存在自己的瀏覽器裡</dd></div><div><dt>裝置</dt><dd>桌面按鈕和開機自動打開只支援 Windows；其他電腦可以在網頁直接打開網站</dd></div></dl></div>
+<img src="puzzle-make.webp" width="1600" height="900" alt="設定畫面，中間是螢幕縮小圖，右邊是可以放進去的積木">
+<div class="shots">
+<figure><img src="puzzle-open.webp" width="1600" height="900" loading="lazy" alt="三種打開方式並排的畫面"><figcaption>三種打開方式，按下去會開什麼都先列出來</figcaption></figure>
+<figure><img src="puzzle-guide.webp" width="1600" height="900" loading="lazy" alt="使用教學的畫面"><figcaption>使用教學：四步就會用</figcaption></figure>
+<figure><img src="puzzle-step.webp" width="1600" height="900" loading="lazy" alt="一步一步的設定畫面"><figcaption>不熟的人，可以切換成一步一步</figcaption></figure>
+<figure><img src="puzzle-blocked.webp" width="1600" height="900" loading="lazy" alt="說明檔案為什麼會被封鎖的頁面"><figcaption>被 Windows 擋下時，說明原因和解決方式</figcaption></figure>
+<figure><img src="puzzle-hex.webp" width="1600" height="900" loading="lazy" alt="六角風格的設定畫面"><figcaption>風格：六角</figcaption></figure>
+<figure><img src="puzzle-solid.webp" width="1600" height="900" loading="lazy" alt="立體風格的設定畫面"><figcaption>風格：立體</figcaption></figure>
+</div><p class="note">目前版本 v1.3.0（2026-12-29）。</p></div></section>
+
+<section class="band detail" data-view="puzzle-notes" hidden><div class="in"><a class="back" href="#puzzle">← 回到環境拼圖</a>
+<h1 tabindex="-1">環境拼圖的設計思路</h1>
+<p class="lead">整理自這個工具的設計思路、架構書和版本紀錄，從 v0.1 到 v1.3。題目、操作方式和取捨由我決定，AI 協助提案和寫程式。</p>
+<div class="think">
+<section><div><h2>要解決的問題</h2><p class="day">起點</p></div><div><p>每次開電腦，都要重新打開同樣的網站和程式，再把視窗一個個排好。</p><p>現成的工具做得到，但要先安裝，再摸熟設定。所以我要做的不是更多功能，而是把門檻降到不會寫程式的人也能用。</p></div></section>
+<section><div><h2>先定選題的規則</h2><p class="day">取捨</p></div><div><p>這個題目，是否決了好幾個構想之後留下來的。過程中得到三條規則：不認識我的人也用得到、懶人也能用、打開就懂。</p><p>例如有個構想叫「我放哪了」，因為要求人平常先做紀錄，不符合「懶人也能用」，就放棄了。</p></div></section>
+<section><div><h2>從寫死的檔案，到自己拼</h2><p class="day">v0.1 → v0.2</p></div><div><p>第一版只是一個寫死內容的檔案，點下去會打開固定的幾個網站。但每個人的工作環境不同，也不是每個人都會改程式，所以我決定改用積木，讓使用者自己拼。</p><p>AI 提出用螢幕縮小圖當編輯區：看到的位置，就是視窗會出現的位置，不用輸入座標。</p></div></section>
+<section><div><h2>我自己都看不懂，路人一定會卡住</h2><p class="day">v0.3</p></div><div><p>積木編輯器做出來後，頁面上很多地方我看不懂用途。於是改成照順序一步步做，每一塊都寫明用來做什麼。</p><p>「預演」功能也拿掉了。它只播放動畫，沒有實際用途，反而讓人困惑。</p></div></section>
+<section><div><h2>五個網站，只打開一個</h2><p class="day">v0.3</p></div><div><p>我在一格裡放了五個網站，按「直接打開」，只出現一個 YouTube。原因是瀏覽器只放行一個彈出視窗。</p><p>現在只要有一個被擋，就全部不開，並說明怎麼允許。只開一半，會讓人以為壞了。只有一格時，也改成開分頁，不再疊一堆視窗。</p></div></section>
+<section><div><h2>每天要用的時候，不該再開網頁</h2><p class="day">關鍵決定</p></div><div><p>為了打開工作環境，還要先打開一個網頁，是多此一舉。所以網頁只負責拼和修改，每天用的是桌面上的按鈕，也可以設定成開機後自動打開。</p><p>「在網頁直接打開」保留下來，讓第一次來的人不用下載，就能先看到效果。</p></div></section>
+<section><div><h2>被 Windows 擋下來，怎麼辦</h2><p class="day">信任</p></div><div><p>下載的檔案會被 Windows 封鎖。AI 建議不要繞過，因為那是保護機制，改成教使用者自己解除。我要求做成一整頁說明，讓人知道原因，而不只是照著按。</p><p>只說「放心」不夠誠實。所以檔案是看得懂的純文字，說明裡也教人先打開檢查，再決定要不要解除。</p></div></section>
+<section><div><h2>會裝，也要會拆</h2><p class="day">v1.1</p></div><div><p>只教怎麼設定，別人不敢放心試。所以我要求補上怎麼移除、疑難排解，每一頁也都能回上一頁。</p></div></section>
+<section><div><h2>熟的人和不熟的人</h2><p class="day">v1.0</p></div><div><p>熟的人想一次看完、自己操作，不熟的人需要有人帶。所以設定頁可以切換「全部顯示」和「一步一步」，會用的人不必被教學擋住。</p></div></section>
+<section><div><h2>只有積木有顏色</h2><p class="day">v1.0 → v1.3</p></div><div><p>原本是紫底粗框，太亮、太擠，每樣東西都在搶注意力。我改成大量留白，只讓積木有顏色。</p><p>後來看了三種風格，我都喜歡，就讓使用者自己挑。三種共用同一套骨架，只換外皮，按鈕都在原位。AI 建議先找人試用再做風格，我決定先把外觀完成。</p></div></section>
+<section><div><h2>名字改過一次</h2><p class="day">v1.2</p></div><div><p>原本叫「拼桌面」，但會讓人以為是換桌布或排圖示。改成「環境拼圖」，對得上積木的樣子，再固定搭配一句副標，避免被當成拼圖遊戲。</p></div></section>
+<section><div><h2>目前知道的限制</h2><p class="day">目前</p></div><div><p>桌面按鈕只支援 Windows，而且每次重新下載，都要再解除封鎖一次。要讓陌生人完全不被擋，得做成正式軟體並付費取得簽章，現階段不值得。</p><p>功能不是全新的，特色在於簡單。接下來要找朋友試用，不教他們，看他們卡在哪裡。</p></div></section>
+</div><div class="row"><a class="btn" href="#puzzle">回到環境拼圖</a></div></div></section>
 
 <section class="band detail" data-view="game" hidden><div class="ban"><img src="game-board.webp" alt="" style="object-position:center bottom"><div class="cap"><div class="in"><a class="back" href="#work">← 回到作品</a><h1 tabindex="-1">友情破壞器</h1></div></div></div><div class="in">
 <div class="info"><div><p style="margin-top:0">每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，在守住自己國王的同時，想辦法打倒別人。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a><a class="btn line" href="#game-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/friendship-breaker" target="_blank" rel="noopener">看程式碼</a></div></div>
@@ -271,17 +306,34 @@ const show=first=>{
   else if(h==='home')scrollTo({top:0,behavior:'instant'});
   else if(h&&document.getElementById(h))document.getElementById(h).scrollIntoView({behavior:'instant'});
 };
+// 作品分類：點了只留下那一類，卡片滑到新位置
+const tabs=[...document.querySelectorAll('.tabs button')],cards=[...document.querySelectorAll('.list .card')];
+let sortNo=0;
+const sort=(b,move=true)=>{
+  const no=++sortNo,go=()=>{
+    tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+    document.querySelector('.kinds p').textContent=b.dataset.about;
+    cards.forEach(c=>c.hidden=b!==tabs[0]&&c.dataset.kind!==b.textContent);
+  };
+  if(!move||!document.startViewTransition||matchMedia('(prefers-reduced-motion:reduce)').matches){go();return}
+  const bar=document.querySelector('.bar'),named=[...cards,bar];
+  named.forEach((c,i)=>c.style.viewTransitionName='c'+i);
+  const vt=document.startViewTransition(go);
+  vt.ready.catch(()=>{});vt.finished.finally(()=>{if(no===sortNo)named.forEach(c=>c.style.viewTransitionName='')});
+};
+tabs.forEach(b=>b.addEventListener('click',()=>{if(b.getAttribute('aria-pressed')!=='true')sort(b)}));
 // 從作品卡片進出時，卡片的圖直接放大成作品頁的橫幅
 let from=views[0];
 const turn=()=>{
   const old=from,h=location.hash.slice(1),v=from=views.find(x=>x.dataset.view===h)||views[0];
   const page=[old,v].find(x=>x!==views[0]&&x.querySelector('.ban')),card=page&&views[0].querySelector(`.card[href="#${page.dataset.view}"] .pic`);
+  if(card&&card.parentElement.hidden)sort(tabs[0],false); // 要回去的卡片被分類收起來時，先恢復成全部
   const home=()=>{if(card&&v===views[0]&&h==='work')card.parentElement.scrollIntoView({block:'center',behavior:'instant'})};
   if(old===v||!card||(old!==views[0]&&v!==views[0])||!document.startViewTransition||matchMedia('(prefers-reduced-motion:reduce)').matches){show();home();return}
   const ban=page.querySelector('.ban img'),cap=page.querySelector('.cap'),bar=document.querySelector('.bar'),name=(el,n)=>{el.style.viewTransitionName=n};
   const seen=()=>{const q=card.getBoundingClientRect();return q.bottom>60&&q.top<innerHeight};
   const doc=document.documentElement,dir=v===page?'grow':'shrink';
-  doc.classList.remove('grow','shrink');doc.classList.add(dir);doc.style.setProperty('--p',{game:'100%','four-windows':'60%'}[page.dataset.view]||'0%');
+  doc.classList.remove('grow','shrink');doc.classList.add(dir);doc.style.setProperty('--p',{game:'100%','four-windows':'60%',puzzle:'40%'}[page.dataset.view]||'0%');
   name(bar,'bar');
   if(v===page){if(seen())name(card,'shot')}else{const q=ban.getBoundingClientRect();if(q.bottom>60){name(ban,'shot');name(cap,'cap')}}
   const vt=document.startViewTransition(async()=>{
@@ -361,10 +413,12 @@ const shapes={
   dashboard:(i,j)=>{const b=i===0&&Math.abs(j)<4?bars[3-j]:0;return b?[b,j===-3?1:.3+b*.13,1.2,0]:[0,0,.55,0]},
   // 四扇窗：2×2 的四個區塊，輪流亮起
   'four-windows':(i,j,t,now)=>{if(!i||!j||Math.abs(i)>2||Math.abs(j)>2)return[0,0,.5,0];const q=i<0?(j<0?0:3):(j<0?1:2);return[.85,q===(still?2:Math.floor((now-swT)/1100+2)%4)?1:.1,1.1,0]},
+  // 拼圖：三塊大小不同的視窗依序拼上底板，最後一起亮
+  puzzle:(i,j,t,now)=>{if(Math.abs(i)>2||Math.abs(j)>2)return[0,0,.5,0];if(Math.abs(i)===2||Math.abs(j)===2)return[.22,0,1,0];const q=i<1?0:j<0?1:2,c=still?4e3:(now-swT)%6400,up=c>350+q*650;return[up?[1,1.4,.72][q]:.05,up?(c>2500?[.8,1,.62][q]:.14):0,1.15,0]},
   // 裂成兩半：原本靠在一起的兩塊亮方塊，被裂縫分開
   game:(i,j,t)=>{const s=i+j,u=i-j,left=u<0||(u===0&&(s&3)===0),e=Math.exp(-Math.abs(u)/2);const two=s===1&&Math.abs(u)===1;return[two?1.55:(.85+t.r*.4)*e,two?1:.1*e,.6+.7*e,left?-1.05:1.05]}
 };
-const camY={dashboard:1.65,'four-windows':.3,game:.2};
+const camY={dashboard:1.65,'four-windows':.3,game:.2,puzzle:.35};
 const spring=(o,v,k,to,w,dt)=>{const d=o[k]-to,q=v[k]+w*d,e=Math.exp(-w*dt);o[k]=to+(d+q*dt)*e;v[k]=(v[k]-w*q*dt)*e};
 const size=()=>{
   const r=hero.getBoundingClientRect(),d=low?1:Math.min(devicePixelRatio||1,2);if(!r.width)return;
