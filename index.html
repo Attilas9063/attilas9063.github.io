@@ -338,7 +338,7 @@ const pw=(v,now)=>{const s=now-v.t;return (v.k||1)*sm(s/(v.k?520:260))*Math.exp(
 const draw=now=>{
   // 開場：方塊從外圍往中間升起，最後那一塊才亮
   const T=intro?(t0?now-t0:0):1e5,ease=Math.min(1,1-Math.pow(.92,Math.max(1,now-last)/33));
-  if(T>2600)intro=false;
+  if(T>2600&&intro){intro=false;document.documentElement.classList.remove('intro')}
   if(intro&&!pulsed&&T>1600){pulsed=true;const l=tiles.find(t=>t.lit);if(l)waves.push({x:l.x,y:l.y,t:now,k:.55})}
   waves=waves.filter(v=>now-v.t<2600);
   g.fillStyle='#050506';g.fillRect(0,0,W,H);
@@ -378,6 +378,8 @@ hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();mx=
 hero.addEventListener('click',e=>{if(still||e.target.closest('a'))return;const r=hero.getBoundingClientRect();waves.push({x:e.clientX-r.left,y:e.clientY-r.top,t:performance.now()});if(waves.length>6)waves.shift()});
 hero.addEventListener('mousedown',e=>{if(e.target===hero)e.preventDefault()});
 addEventListener('skipintro',()=>{intro=false});
+// 換頁就結束開場，回到首頁時文字才不會又重新浮現
+addEventListener('hashchange',()=>{intro=false;document.documentElement.classList.remove('intro')});
 hero.addEventListener('pointerleave',()=>{mx=my=-1e4});
 size();requestAnimationFrame(loop);
 }
