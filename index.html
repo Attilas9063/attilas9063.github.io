@@ -94,13 +94,13 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 .pick a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;background:#0a0a0bcc;box-shadow:inset 0 0 0 1px #37373a;color:#c9c9c6;text-decoration:none;transition:background .25s,color .25s,box-shadow .25s}
 .pick a.go::after{content:"→";margin-left:6px}.pick a.on{background:#1d1d20;color:var(--ink);box-shadow:inset 0 0 0 1px #8a8885}
 .intro .hero .pick .row{animation-delay:1.8s}
-@media(max-width:1240px){.pick a{padding:0 12px}}@media(max-width:480px){.pick .row{display:grid;grid-template-columns:1fr 1fr}.pick a{justify-content:center}}
+@media(max-width:1240px){.pick a{padding:0 12px}}@media(max-width:480px){.pick .row{display:grid;grid-template-columns:1fr 1fr}.pick a:last-child:nth-child(odd){grid-column:1/-1}.pick a{justify-content:center}}
 </style>
 <section class="hero" id="home"><canvas id="field" aria-hidden="true"></canvas>
 <div><h1>想到什麼就動手做<br>將創意付諸實行是我的專長</h1>
 <p>我是 Attilas，擅長將一個虛無飄渺的創意與構想，藉由規劃、架構、取捨、討論與測試，變成實際可以看見的作品。</p>
 <div class="row"><a class="btn" href="#work">看作品</a><a class="btn line" href="#contact">聯絡我</a></div></div>
-<div class="pick" id="pick"><div class="row"><a href="#dashboard">投資儀表板</a><a href="#puzzle">環境拼圖</a><a href="#game">友情破壞器</a><a href="#four-windows">四格心戰</a></div></div></section>
+<div class="pick" id="pick"><div class="row"><a href="#dashboard">投資儀表板</a><a href="#puzzle">環境拼圖</a><a href="#interior">虛構室內設計</a><a href="#game">友情破壞器</a><a href="#four-windows">四格心戰</a></div></div></section>
 
 <style>
 .kinds{display:flex;flex-wrap:wrap;align-items:center;gap:14px clamp(20px,3vw,40px);margin-bottom:clamp(20px,2.4vw,32px)}.kinds .tabs{display:flex;gap:8px}
@@ -118,10 +118,11 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 @media(max-width:700px){.list{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.kinds .tabs{width:100%}.tabs button{flex:1 1 auto;padding:0 8px}}
 </style>
 <section class="band" id="work"><div class="in">
-<div class="kinds"><h2>作品</h2><div class="tabs" role="group" aria-label="作品分類"><button type="button" aria-pressed="true" data-about="">全部</button><button type="button" aria-pressed="false" data-kind="系統" data-about="把散落各處的資料和流程，收進同一個地方。">系統</button><button type="button" aria-pressed="false" data-kind="小工具" data-about="把每天重複的小麻煩，變成按一下就好。">小工具</button><button type="button" aria-pressed="false" data-kind="遊戲" data-about="從規則開始設計，再依玩家回饋一版一版改。">遊戲</button></div><p aria-live="polite"></p></div>
+<div class="kinds"><h2>作品</h2><div class="tabs" role="group" aria-label="作品分類"><button type="button" aria-pressed="true" data-about="">全部</button><button type="button" aria-pressed="false" data-kind="系統" data-about="把散落各處的資料和流程，收進同一個地方。">系統</button><button type="button" aria-pressed="false" data-kind="小工具" data-about="把每天重複的小麻煩，變成按一下就好。">小工具</button><button type="button" aria-pressed="false" data-kind="網站" data-about="先想清楚客人會問什麼，再決定網站怎麼帶路。">網站</button><button type="button" aria-pressed="false" data-kind="遊戲" data-about="從規則開始設計，再依玩家回饋一版一版改。">遊戲</button></div><p aria-live="polite"></p></div>
 <div class="list">
 <a class="card" data-kind="系統" href="#dashboard"><div class="pic"><img src="market.webp" width="1800" height="841" alt=""></div><div class="txt"><div><h3>投資儀表板<small>系統</small></h3><p>股票、期貨與總經指標的整合管理系統</p></div><span>看截圖與說明</span></div></a>
 <a class="card" data-kind="小工具" href="#puzzle"><div class="pic"><img src="puzzle-home.webp" width="1600" height="900" alt="" style="object-position:center 40%"></div><div class="txt"><div><h3>環境拼圖<small>小工具</small></h3><p>不懂程式的人，也能自己安排工作環境，一鍵全部打開</p></div><span>看截圖與說明</span></div></a>
+<a class="card" data-kind="網站" href="#interior"><div class="pic"><img src="fi-home.webp" width="1600" height="900" alt="" style="object-position:center 40%"></div><div class="txt"><div><h3>虛構室內設計<small>網站</small></h3><p>先幫客人弄清楚自己的狀況，再決定要不要找設計師</p></div><span>看截圖與說明</span></div></a>
 <a class="card" data-kind="遊戲" href="#game"><div class="pic"><img src="game-board.webp" width="1600" height="900" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器<small>遊戲</small></h3><p>藏好國王、結盟再背叛的卡牌桌遊，可以和朋友連線玩</p></div><span>看截圖與說明</span></div></a>
 <a class="card" data-kind="遊戲" href="#four-windows"><div class="pic"><img src="fw-title.webp" width="1600" height="900" alt="" style="object-position:center 60%"></div><div class="txt"><div><h3>四格心戰<small>遊戲</small></h3><p>打聽、假裝、質疑，猜出對手四扇窗後面是誰</p></div><span>看截圖與說明</span></div></a>
 </div>
@@ -133,7 +134,7 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 @media(max-width:820px){.sk dl>div{grid-template-columns:minmax(0,1fr);padding:26px 0}.sk dt{font-size:20px;font-weight:700;color:#fff}.sk dd{color:#c9c9c6}.sk dd+dd{padding-left:14px;border-left:2px solid #4a4a4d;font-size:14px}}
 </style>
 <section class="band sk" id="skills"><div class="in"><h2>我會做的事，和做過的證明</h2><dl>
-<div><dt>釐清需求</dt><dd>把「好麻煩」拆成具體要解決的問題，決定先做什麼、不做什麼。</dd><dd>投資儀表板：把自己管理投資的需求，整理成一套完整系統<br>環境拼圖：每天重開網站、重排視窗的麻煩，變成拼一次就好</dd></div>
+<div><dt>釐清需求</dt><dd>把「好麻煩」拆成具體要解決的問題，決定先做什麼、不做什麼。</dd><dd>投資儀表板：把自己管理投資的需求，整理成一套完整系統<br>環境拼圖：每天重開網站、重排視窗的麻煩，變成拼一次就好<br>虛構室內設計：把不知從何問起的客人，帶到清楚自己要什麼</dd></div>
 <div><dt>規劃系統架構</dt><dd>把大系統切成各自獨立的模組，讓功能可以一個一個加上去。</dd><dd>投資儀表板：股票 11 個模組、期貨 6 個模組</dd></div>
 <div><dt>設計規則</dt><dd>訂出清楚的規則，讓每個選擇都有意義。</dd><dd>友情破壞器：37 種卡牌、10 種國王技能、7 種職業<br>四格心戰：先把「賭的感覺」拆成比例，再用它決定每個取捨</dd></div>
 <div><dt>測試與改善</dt><dd>找人實際使用，從回饋裡找出真正該改的地方。</dd><dd>友情破壞器：從試玩版 v0.8.1 一路改到 v2.18</dd></div>
@@ -164,8 +165,8 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 /* 卡片放大成作品頁 */
 ::view-transition-group(*){animation-duration:.55s;animation-timing-function:cubic-bezier(.3,.7,.1,1)}::view-transition-old(root),::view-transition-new(root){animation-duration:.4s}
 /* 兩張圖用同樣的比例和位置疊著放大，才不會有重影 */
-::view-transition-group(shot){overflow:clip}::view-transition-old(shot),::view-transition-new(shot){width:100%;height:auto;inset:auto;top:var(--p,0%);left:0;transform:translateY(calc(var(--p,0%)*-1));mix-blend-mode:normal}
-.grow::view-transition-old(shot){animation:none;opacity:1}.shrink::view-transition-new(shot){animation:none;opacity:1;z-index:0}.shrink::view-transition-old(shot){z-index:1}
+::view-transition-group(shot){overflow:clip}::view-transition-old(shot),::view-transition-new(shot){width:100%;height:auto;inset:auto;top:var(--p,0%);left:0;transform:translateY(calc(var(--p,0%)*-1));mix-blend-mode:normal!important}
+@keyframes under{to{opacity:0}}.grow::view-transition-old(shot){animation:under .2s .25s both}.shrink::view-transition-new(shot){animation:none;opacity:1;z-index:0}.shrink::view-transition-old(shot){z-index:1}
 ::view-transition-new(cap){animation-delay:.12s;animation-duration:.4s}::view-transition-old(cap){animation-duration:.15s}
 .detail{border-top:0;padding-top:32px}.back{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);margin-bottom:20px}.detail h1{font-size:clamp(27px,min(3.2vw,7vh),42px);outline:0}
 .info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,88px);margin-bottom:clamp(32px,4vw,56px)}.info p{margin-top:16px;color:#c9c9c6}.info .btn{margin-top:24px}
@@ -238,6 +239,37 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 <section><div><h2>名字改過一次</h2><p class="day">v1.2</p></div><div><p>原本叫「拼桌面」，但會讓人以為是換桌布或排圖示。改成「環境拼圖」，對得上積木的樣子，再固定搭配一句副標，避免被當成拼圖遊戲。</p></div></section>
 <section><div><h2>目前知道的限制</h2><p class="day">目前</p></div><div><p>桌面按鈕只支援 Windows，而且每次重新下載，都要再解除封鎖一次。要讓陌生人完全不被擋，得做成正式軟體並付費取得簽章，現階段不值得。</p><p>功能不是全新的，特色在於簡單。接下來要找朋友試用，不教他們，看他們卡在哪裡。</p></div></section>
 </div><div class="row"><a class="btn" href="#puzzle">回到環境拼圖</a></div></div></section>
+
+<section class="band detail" data-view="interior" hidden><div class="ban"><img src="fi-top.webp" alt="" style="object-position:center 40%"><div class="cap"><div class="in"><a class="back" href="#work">← 回到作品</a><h1 tabindex="-1">虛構室內設計</h1></div></div></div><div class="in">
+<div class="info"><div><p style="margin-top:0">想裝潢的人，常常還不清楚自己的狀況，就要開始找設計師。這個網站先用六題幫客人弄清楚該注意什麼、大概要花多少，再讓他決定要不要諮詢。狀況單純的話，網站會直接說可以自己處理。</p><p>虛構店家，自主作品。我負責：題材與客人設定、網站目標、風格方向、實際操作找問題。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/fictional-interior/" target="_blank" rel="noopener">打開網站</a><a class="btn line" href="#interior-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/fictional-interior" target="_blank" rel="noopener">看程式碼</a></div></div>
+<dl><div><dt>頁面</dt><dd>主頁、案例、自我評估、預約諮詢、常見問題</dd></div><div><dt>客人</dt><dd>第一次買房、老屋翻新、大坪數住宅、開店或辦公室</dd></div><div><dt>自我評估</dt><dd>六題，依客人的種類問不同的問題，不用留電話</dd></div><div><dt>結果</dt><dd>三種建議、費用拆開列出，開店的人還有從開幕日往回排的時間表</dd></div><div><dt>預約</dt><dd>自動帶入評估結果；這是示範表單，資料不會送出</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器都可以打開</dd></div></dl></div>
+<img src="fi-home.webp" width="1600" height="900" alt="虛構室內設計的主頁，背景是傍晚的客廳">
+<div class="shots">
+<figure><img src="fi-ask.webp" width="1600" height="900" loading="lazy" alt="自我評估第四題，選了漏水和電線很舊"><figcaption>自我評估：每答完一題，就開一扇門</figcaption></figure>
+<figure><img src="fi-result.webp" width="1600" height="900" loading="lazy" alt="評估結果頁，有建議、預算和注意事項"><figcaption>結果：該注意什麼、費用怎麼來的</figcaption></figure>
+<figure><img src="fi-plan.webp" width="1600" height="900" loading="lazy" alt="從開幕日往回排的時間表"><figcaption>開店的客人，多一張從開幕日往回排的時間表</figcaption></figure>
+<figure><img src="fi-contact.webp" width="1600" height="900" loading="lazy" alt="預約諮詢頁，右邊是帶過來的評估結果"><figcaption>預約諮詢：評估結果自動帶入，不用再說一次</figcaption></figure>
+<figure><img src="fi-cases.webp" width="1600" height="900" loading="lazy" alt="案例頁，老屋翻新的示意案例"><figcaption>案例：寫出擔心、做法和取捨</figcaption></figure>
+<figure><img src="fi-faq.webp" width="1600" height="900" loading="lazy" alt="常見問題頁，可以搜尋"><figcaption>常見問題：18 題，可以搜尋</figcaption></figure>
+</div><p class="note">公司、案例和金額都是虛構或示範。圖片來自 Unsplash，是情境示意，不是完工案例。</p></div></section>
+
+<section class="band detail" data-view="interior-notes" hidden><div class="in"><a class="back" href="#interior">← 回到虛構室內設計</a>
+<h1 tabindex="-1">虛構室內設計的設計思路</h1>
+<p class="lead">整理自這個網站的設計思路、版本紀錄和協作過程，2026 年 12 月 29 日到 30 日。題材、方向和取捨由我決定，AI 提供選項、查資料、寫文案和寫程式。</p>
+<div class="think">
+<section><div><h2>想解決的問題</h2><p class="day">起點</p></div><div><p>想裝潢的人，常常還不清楚自己的狀況，就要開始找設計師。他們不知道該注意什麼、大概要花多少錢，也不確定需不需要請專業。</p><p>所以這個網站的目標不是直接推銷，而是先幫客人釐清狀況，再讓他自然走到諮詢。</p></div></section>
+<section><div><h2>四種客人都做</h2><p class="day">我的決定</p></div><div><p>AI 建議只做首購的小家庭。我決定四種客人都做，因為我想練習一個網站怎麼處理不同的需求。</p><p>所以評估的第一題就是選空間種類，後面的問題和建議也跟著不同：老屋會問漏水和電線，開店會問排煙和開幕日。</p></div></section>
+<section><div><h2>先評估，不用留電話</h2><p class="day">核心</p></div><div><p>自我評估是整個網站的核心：六題，一次只答一題。客人還在了解階段，先要電話容易讓人離開，所以看結果不用留任何聯絡方式。</p><p>想預約的話，結果會自動帶進表單，不用再填一次。</p></div></section>
+<section><div><h2>該自己處理的，就老實說</h2><p class="day">信任</p></div><div><p>結果分成三種：可以自己處理、先問過專業的人、請專業到現場看。狀況單純的人，網站會帶他去看常見問題，不會推銷預約。</p><p>反過來，漏水、用電、拆牆這類問題，一律建議請專業看。</p></div></section>
+<section><div><h2>預算不能只給一個數字</h2><p class="day">結果頁</p></div><div><p>預算會拆成工程費、設計費和監工費，也說明什麼會讓費用變高或變低。</p><p>開店的客人在意的是開幕日，所以多一張時間表，從開幕日往回排。時間不夠，會直接提醒。</p></div></section>
+<section><div><h2>從圖紙，到像一個家</h2><p class="day">12 月 29 日至 30 日</p></div><div><p>第一版是圖紙感，白底黑線，用紅筆把客人的問題寫在平面圖上。後來我提供四張喜歡的室內照片，改成米白、奶茶和木頭色。少了一點特別，但更像一個家。</p><p>插圖我覺得沒人想看，換成實景；實景的圖片感又太重，再讓圖片淡入背景。字體也太僵硬，換成有手寫感的楷體。主頁的樣子一共改了五版。</p></div></section>
+<section><div><h2>一扇門，用在整個網站</h2><p class="day">畫面</p></div><div><p>平面圖上的開門記號，被用來當商標、主頁的入口，還有評估的進度：每答完一題，就開一扇門。</p></div></section>
+<section><div><h2>自己用過，才發現的問題</h2><p class="day">12 月 30 日</p></div><div><p>我實際操作時，發現第六題的選項下面出現亂碼。AI 修正後，再檢查所有的答案組合。</p><p>回主頁也不夠清楚。AI 加了門形標誌，但我覺得看不出可以點，於是左上角直接寫「回到主畫面」，標誌移到中間當商標。</p></div></section>
+<section><div><h2>功能都對，但少了什麼</h2><p class="day">12 月 30 日</p></div><div><p>功能沒問題，我卻覺得少了什麼。AI 判斷是結果頁只有數字和提醒，看不到完成後的樣子，於是加入同類型空間的畫面，並連到案例。</p></div></section>
+<section><div><h2>知道什麼時候停</h2><p class="day">取捨</p></div><div><p>原本也考慮讓客人自己組裝格局，但手機很難操作，多數人也不會畫格局，所以沒有做。</p><p>最後我發現，答題時已經看過結果頁的那張圖。AI 提議再調整，我決定不改。這個作品要展示的是和 AI 協作設計網頁的能力，不需要一直細修圖片。</p></div></section>
+<section><div><h2>不熟的行業，數字怎麼來</h2><p class="day">誠實</p></div><div><p>我不熟悉裝潢，所以請 AI 查行情，再擬出示範金額。每個出現金額的地方都註明不是實際報價。其中大坪數和開店的依據比較少，開店時間表的週數則是自己設定的。</p></div></section>
+<section><div><h2>目前知道的限制</h2><p class="day">目前</p></div><div><p>還沒請沒看過網站的人測試，不知道別人會卡在哪裡。</p><p>大坪數的客人重視材質和細節，現在只有一個案例和一張圖，還不夠有說服力。</p></div></section>
+</div><div class="row acts"><a class="btn" href="#interior">回到虛構室內設計</a></div></div></section>
 
 <section class="band detail" data-view="game" hidden><div class="ban"><img src="game-board.webp" alt="" style="object-position:center bottom"><div class="cap"><div class="in"><a class="back" href="#work">← 回到作品</a><h1 tabindex="-1">友情破壞器</h1></div></div></div><div class="in">
 <div class="info"><div><p style="margin-top:0">每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，在守住自己國王的同時，想辦法打倒別人。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a><a class="btn line" href="#game-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/friendship-breaker" target="_blank" rel="noopener">看程式碼</a></div></div>
@@ -662,7 +694,82 @@ const EN={
 "已複製":"Copied",
 "無法複製，請手動選取上方地址":"Couldn't copy. Please select the address above.",
 "Attilas 作品集":"Attilas | Portfolio",
-"Attilas 的作品集：想到什麼就動手做，將創意付諸實行是我的專長。":"Attilas's portfolio: when I get an idea, I build it. Making ideas real is what I do best."
+"Attilas 的作品集：想到什麼就動手做，將創意付諸實行是我的專長。":"Attilas's portfolio: when I get an idea, I build it. Making ideas real is what I do best.",
+"虛構室內設計":"Fictional Interior",
+"先想清楚客人會問什麼，再決定網站怎麼帶路。":"Working out what visitors will ask first, then deciding how the site should guide them.",
+"網站":"Websites",
+"先幫客人弄清楚自己的狀況，再決定要不要找設計師":"Helps people understand their own situation first, then decide whether they need a designer",
+"虛構室內設計：把不知從何問起的客人，帶到清楚自己要什麼":"Fictional Interior: takes people who don't know where to start and helps them see what they need",
+"頁面":"Pages",
+"主頁、案例、自我評估、預約諮詢、常見問題":"Home, examples, self-assessment, booking, FAQ",
+"客人":"Visitors",
+"第一次買房、老屋翻新、大坪數住宅、開店或辦公室":"First-time buyers, older homes to renovate, large homes, shops and offices",
+"自我評估":"Self-assessment",
+"六題，依客人的種類問不同的問題，不用留電話":"Six questions that change with the type of visitor. No phone number needed",
+"結果":"Results",
+"三種建議、費用拆開列出，開店的人還有從開幕日往回排的時間表":"Three kinds of advice and an itemised cost range, plus a schedule counted back from opening day for shops",
+"預約":"Booking",
+"自動帶入評估結果；這是示範表單，資料不會送出":"Fills in the assessment results automatically. It is a demo form, so nothing is sent",
+"電腦與手機瀏覽器都可以打開":"Computer and mobile browsers. The site is in Chinese only",
+"想裝潢的人，常常還不清楚自己的狀況，就要開始找設計師。這個網站先用六題幫客人弄清楚該注意什麼、大概要花多少，再讓他決定要不要諮詢。狀況單純的話，網站會直接說可以自己處理。":"People who want to renovate often have to look for a designer before they understand their own situation. This site starts with six questions that show what to watch for and roughly what it costs, then lets them decide whether to book a consultation. If the job is simple, it says plainly that they can handle it themselves.",
+"虛構店家，自主作品。我負責：題材與客人設定、網站目標、風格方向、實際操作找問題。":"A fictional business and a self-initiated project. My part: the topic and audience, the goal of the site, the visual direction, and finding problems by using it.",
+"打開網站":"Open the site",
+"虛構室內設計的主頁，背景是傍晚的客廳":"Home page of Fictional Interior, with an evening living room in the background",
+"自我評估第四題，選了漏水和電線很舊":"Question four of the self-assessment, with leaks and old wiring selected",
+"自我評估：每答完一題，就開一扇門":"Self-assessment: a door opens with every answer",
+"評估結果頁，有建議、預算和注意事項":"Results page with advice, a budget and things to watch for",
+"結果：該注意什麼、費用怎麼來的":"Results: what to watch for, and where the cost comes from",
+"從開幕日往回排的時間表":"A schedule counted back from opening day",
+"開店的客人，多一張從開幕日往回排的時間表":"Shops also get a schedule counted back from opening day",
+"預約諮詢頁，右邊是帶過來的評估結果":"Booking page with the assessment results carried over on the right",
+"預約諮詢：評估結果自動帶入，不用再說一次":"Booking: results are carried over, so nobody has to repeat themselves",
+"案例頁，老屋翻新的示意案例":"Examples page showing an older home",
+"案例：寫出擔心、做法和取捨":"Examples: the worry, the approach and the trade-off",
+"常見問題頁，可以搜尋":"FAQ page with search",
+"常見問題：18 題，可以搜尋":"FAQ: 18 questions, searchable",
+"公司、案例和金額都是虛構或示範。圖片來自 Unsplash，是情境示意，不是完工案例。":"The company, the examples and the prices are fictional or for demonstration. Photos are from Unsplash and only set the mood. They are not finished projects.",
+"想解決的問題":"What it tries to solve",
+"想裝潢的人，常常還不清楚自己的狀況，就要開始找設計師。他們不知道該注意什麼、大概要花多少錢，也不確定需不需要請專業。":"People who want to renovate often have to look for a designer before they understand their own situation. They don't know what to watch for or roughly what it will cost, and they aren't sure they need a professional at all.",
+"所以這個網站的目標不是直接推銷，而是先幫客人釐清狀況，再讓他自然走到諮詢。":"So the goal isn't to sell straight away. The site helps people get clear first, and lets the consultation follow naturally.",
+"四種客人都做":"Serving four kinds of visitors",
+"我的決定":"My decision",
+"AI 建議只做首購的小家庭。我決定四種客人都做，因為我想練習一個網站怎麼處理不同的需求。":"AI suggested focusing only on small families buying their first home. I decided to serve all four kinds, because I wanted to practise handling different needs in one site.",
+"所以評估的第一題就是選空間種類，後面的問題和建議也跟著不同：老屋會問漏水和電線，開店會問排煙和開幕日。":"That is why the first question asks what kind of space it is, and everything after it changes. Older homes are asked about leaks and wiring. Shops are asked about ventilation and opening day.",
+"先評估，不用留電話":"Assess first, no phone number",
+"核心":"Core idea",
+"自我評估是整個網站的核心：六題，一次只答一題。客人還在了解階段，先要電話容易讓人離開，所以看結果不用留任何聯絡方式。":"The self-assessment is the heart of the site: six questions, one at a time. Visitors are still finding out, and asking for a phone number too early drives them away, so no contact details are needed to see the results.",
+"想預約的話，結果會自動帶進表單，不用再填一次。":"If they do want to book, the results go into the form automatically, with nothing to fill in twice.",
+"該自己處理的，就老實說":"Saying so when they don't need us",
+"結果分成三種：可以自己處理、先問過專業的人、請專業到現場看。狀況單純的人，網站會帶他去看常見問題，不會推銷預約。":"There are three results: handle it yourself, ask a professional first, or have one come and look. People with a simple job are sent to the FAQ, not pushed to book.",
+"反過來，漏水、用電、拆牆這類問題，一律建議請專業看。":"Leaks, wiring and removing walls are the opposite: the site always recommends a professional.",
+"預算不能只給一個數字":"A budget is more than one number",
+"結果頁":"Results page",
+"預算會拆成工程費、設計費和監工費，也說明什麼會讓費用變高或變低。":"The budget is split into construction, design and supervision, with what pushes the cost up or down.",
+"開店的客人在意的是開幕日，所以多一張時間表，從開幕日往回排。時間不夠，會直接提醒。":"Shop owners care about opening day, so they get a schedule that counts back from it, with a plain warning if there isn't enough time.",
+"從圖紙，到像一個家":"From a floor plan to something like a home",
+"12 月 29 日至 30 日":"December 29 to 30",
+"第一版是圖紙感，白底黑線，用紅筆把客人的問題寫在平面圖上。後來我提供四張喜歡的室內照片，改成米白、奶茶和木頭色。少了一點特別，但更像一個家。":"The first version looked like a floor plan: black lines on white, with visitors' questions written on it in red. Then I shared four interior photos I liked, and it moved to cream, milk tea and wood tones. It became a little less distinctive, but more like a home.",
+"插圖我覺得沒人想看，換成實景；實景的圖片感又太重，再讓圖片淡入背景。字體也太僵硬，換成有手寫感的楷體。主頁的樣子一共改了五版。":"I felt nobody would want to look at illustrations, so they became photos. The photos felt too heavy, so they now fade into the background. The lettering was too stiff, so it changed to a script-like Kai style. The home page went through five versions.",
+"一扇門，用在整個網站":"One door, used everywhere",
+"平面圖上的開門記號，被用來當商標、主頁的入口，還有評估的進度：每答完一題，就開一扇門。":"The door symbol from floor plans became the logo, the entrances on the home page, and the progress marker in the assessment, where a door opens with every answer.",
+"自己用過，才發現的問題":"Problems I only found by using it",
+"12 月 30 日":"December 30",
+"我實際操作時，發現第六題的選項下面出現亂碼。AI 修正後，再檢查所有的答案組合。":"While using it, I found garbled text under the options in question six. AI fixed it, then checked every combination of answers.",
+"回主頁也不夠清楚。AI 加了門形標誌，但我覺得看不出可以點，於是左上角直接寫「回到主畫面」，標誌移到中間當商標。":"Getting back to the home page wasn't clear either. AI added the door symbol, but I didn't think it looked clickable. So the top left now simply says \"Back to home\", and the symbol moved to the centre as the logo.",
+"功能都對，但少了什麼":"Everything worked, but something was missing",
+"功能沒問題，我卻覺得少了什麼。AI 判斷是結果頁只有數字和提醒，看不到完成後的樣子，於是加入同類型空間的畫面，並連到案例。":"Everything worked, yet I felt something was missing. AI's reading was that the results page had only numbers and reminders, with no sense of the finished space. So it now shows a picture of a similar space and links to an example.",
+"知道什麼時候停":"Knowing when to stop",
+"原本也考慮讓客人自己組裝格局，但手機很難操作，多數人也不會畫格局，所以沒有做。":"Letting visitors build their own floor plan was an option, but it is hard to use on a phone and most people can't draw one, so it was left out.",
+"最後我發現，答題時已經看過結果頁的那張圖。AI 提議再調整，我決定不改。這個作品要展示的是和 AI 協作設計網頁的能力，不需要一直細修圖片。":"At the end I noticed that visitors have already seen the results page picture while answering. AI offered to adjust it, and I decided not to. This project is about designing a website together with AI, not about endlessly refining pictures.",
+"不熟的行業，數字怎麼來":"Numbers for a trade I don't know",
+"誠實":"Honesty",
+"我不熟悉裝潢，所以請 AI 查行情，再擬出示範金額。每個出現金額的地方都註明不是實際報價。其中大坪數和開店的依據比較少，開店時間表的週數則是自己設定的。":"I don't know the renovation trade, so I had AI look up market prices and draft sample figures from them. Prices are marked as samples, not real quotes. The figures for large homes and shops have less to go on, and the weeks in the shop schedule are our own assumptions.",
+"還沒請沒看過網站的人測試，不知道別人會卡在哪裡。":"Nobody new to the site has tested it yet, so I don't know where people will get stuck.",
+"大坪數的客人重視材質和細節，現在只有一個案例和一張圖，還不夠有說服力。":"People with large homes care about materials and detail. One example and one picture isn't convincing enough yet.",
+"← 回到虛構室內設計":"← Back to Fictional Interior",
+"虛構室內設計的設計思路":"Fictional Interior: design notes",
+"整理自這個網站的設計思路、版本紀錄和協作過程，2026 年 12 月 29 日到 30 日。題材、方向和取捨由我決定，AI 提供選項、查資料、寫文案和寫程式。":"Based on this site's design notes, version history and collaboration record, December 29 to 30, 2026. The topic, direction and trade-offs were my decisions. AI offered options, did the research, and wrote the copy and the code.",
+"回到虛構室內設計":"Back to Fictional Interior"
 };
 const tr=t=>document.documentElement.lang==='en'&&EN[t]||t;
 {
@@ -727,7 +834,7 @@ const turn=()=>{
   const ban=page.querySelector('.ban img'),cap=page.querySelector('.cap'),bar=document.querySelector('.bar'),name=(el,n)=>{el.style.viewTransitionName=n};
   const seen=()=>{const q=card.getBoundingClientRect();return q.bottom>60&&q.top<innerHeight};
   const doc=document.documentElement,dir=v===page?'grow':'shrink';
-  doc.classList.remove('grow','shrink');doc.classList.add(dir);doc.style.setProperty('--p',{game:'100%','four-windows':'60%',puzzle:'40%'}[page.dataset.view]||'0%');
+  doc.classList.remove('grow','shrink');doc.classList.add(dir);doc.style.setProperty('--p',{game:'100%','four-windows':'60%',puzzle:'40%',interior:'40%'}[page.dataset.view]||'0%');
   name(bar,'bar');
   if(v===page){if(seen())name(card,'shot')}else{const q=ban.getBoundingClientRect();if(q.bottom>60){name(ban,'shot');name(cap,'cap')}}
   const vt=document.startViewTransition(async()=>{
@@ -809,10 +916,15 @@ const shapes={
   'four-windows':(i,j,t,now)=>{if(!i||!j||Math.abs(i)>2||Math.abs(j)>2)return[0,0,.5,0];const q=i<0?(j<0?0:3):(j<0?1:2);return[.85,q===(still?2:Math.floor((now-swT)/1100+2)%4)?1:.1,1.1,0]},
   // 拼圖：三塊大小不同的視窗依序拼上底板，最後一起亮
   puzzle:(i,j,t,now)=>{if(Math.abs(i)>2||Math.abs(j)>2)return[0,0,.5,0];if(Math.abs(i)===2||Math.abs(j)===2)return[.22,0,1,0];const q=i<1?0:j<0?1:2,c=still?4e3:(now-swT)%6400,up=c>350+q*650;return[up?[1,1.4,.72][q]:.05,up?(c>2500?[.8,1,.62][q]:.14):0,1.15,0]},
+  // 平面圖上的門：後面一道牆，門扇從關到開，掃過的地方跟著亮起
+  interior:(i,j,t,now)=>{i++;if(Math.abs(i)>3||j<-2||j>2)return[0,0,.5,0];const c=still?4e3:(now-swT)%6200,open=c>700&&c<5300,mid=c>700&&c<1150||c>4850&&c<5300;
+    if(j===-2)return i<0||i>2?[1,.06,1.15,0]:open?[.05,.12,1,0]:[1.05,i===0?.9:.75,1.15,0];
+    if(i<0||i>2)return[0,0,.55,0];const y=j+2,leaf=mid?i===y||i===y-1&&y<3:i===0&&y<4,r=Math.hypot(i,y);
+    if(open&&leaf&&r<4.1)return[1.05,.95,1.15,0];return open&&r<3.3?[.08,mid&&i<y?0:.22,1,0]:[0,0,.6,0]},
   // 裂成兩半：原本靠在一起的兩塊亮方塊，被裂縫分開
   game:(i,j,t)=>{const s=i+j,u=i-j,left=u<0||(u===0&&(s&3)===0),e=Math.exp(-Math.abs(u)/2);const two=s===1&&Math.abs(u)===1;return[two?1.55:(.85+t.r*.4)*e,two?1:.1*e,.6+.7*e,left?-1.05:1.05]}
 };
-const camY={dashboard:1.65,'four-windows':.3,game:.2,puzzle:.35};
+const camY={interior:1.1,dashboard:1.65,'four-windows':.3,game:.2,puzzle:.35};
 const spring=(o,v,k,to,w,dt)=>{const d=o[k]-to,q=v[k]+w*d,e=Math.exp(-w*dt);o[k]=to+(d+q*dt)*e;v[k]=(v[k]-w*q*dt)*e};
 const size=()=>{
   const r=hero.getBoundingClientRect(),d=low?1:Math.min(devicePixelRatio||1,2);if(!r.width)return;
