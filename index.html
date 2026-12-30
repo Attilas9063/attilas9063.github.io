@@ -70,7 +70,6 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 #lang{min-width:44px;min-height:32px;padding:0 10px;border:0;border-radius:4px;background:none;box-shadow:inset 0 0 0 1px #37373a;color:#c9c9c6;font:inherit;font-size:14px;line-height:1;white-space:nowrap;cursor:pointer;position:relative;transition:background .2s,color .2s}#lang::before{content:"";position:absolute;inset:-6px 0}#lang:hover{background:#1d1d20;color:var(--ink)}#lang:focus-visible{outline:2px solid var(--lit);outline-offset:3px}
 @media(max-width:480px){.bar{gap:clamp(8px,3vw,14px)}.bar a{font-size:14px;white-space:nowrap}}
 @media(max-width:380px){.bar{gap:8px}.bar .logo{gap:7px}.bar a:first-child{font-size:16px}#lang{min-width:40px;padding:0 7px}}
-@media(max-width:480px){:lang(en) .pick a{padding:0 6px;font-size:14px;white-space:nowrap}}@media(max-width:380px){:lang(en) .pick a{padding:0 4px;font-size:13px}}
 :lang(en) body{line-height:1.7}:lang(en) .hero h1{font-size:clamp(20px,min(5.4vw,22px + .8vw,7vh),42px)}:lang(en) .info dl div{grid-template-columns:7em minmax(0,1fr)}
 </style>
 <style>.bar .logo{display:inline-flex;align-items:center;gap:10px}.logo svg{width:24px;height:23px;flex:none}</style>
@@ -90,17 +89,12 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 <script>if(['','#home'].includes(location.hash))document.documentElement.classList.add('intro')</script>
 <style>
 .hero{flex-wrap:wrap;gap:24px 40px;align-content:flex-end;justify-content:space-between}.hero>div{flex:0 1 auto}
-.pick .row{gap:8px}
-.pick a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;background:#0a0a0bcc;box-shadow:inset 0 0 0 1px #37373a;color:#c9c9c6;text-decoration:none;transition:background .25s,color .25s,box-shadow .25s}
-.pick a.go::after{content:"→";margin-left:6px}.pick a.on{background:#1d1d20;color:var(--ink);box-shadow:inset 0 0 0 1px #8a8885}
-.intro .hero .pick .row{animation-delay:1.8s}
-@media(max-width:1240px){.pick a{padding:0 12px}}@media(max-width:480px){.pick .row{display:grid;grid-template-columns:1fr 1fr}.pick a:last-child:nth-child(odd){grid-column:1/-1}.pick a{justify-content:center}}
 </style>
 <section class="hero" id="home"><canvas id="field" aria-hidden="true"></canvas>
 <div><h1>想到什麼就動手做<br>將創意付諸實行是我的專長</h1>
 <p>我是 Attilas，擅長將一個虛無飄渺的創意與構想，藉由規劃、架構、取捨、討論與測試，變成實際可以看見的作品。</p>
 <div class="row"><a class="btn" href="#work">看作品</a><a class="btn line" href="#contact">聯絡我</a></div></div>
-<div class="pick" id="pick"><div class="row"><a href="#dashboard">投資儀表板</a><a href="#puzzle">環境拼圖</a><a href="#interior">虛構室內設計</a><a href="#game">友情破壞器</a><a href="#four-windows">四格心戰</a></div></div></section>
+</section>
 
 <style>
 .kinds{display:flex;flex-wrap:wrap;align-items:center;gap:14px clamp(20px,3vw,40px);margin-bottom:clamp(20px,2.4vw,32px)}.kinds .tabs{display:flex;gap:8px}
@@ -122,7 +116,8 @@ if(['','#home'].includes(location.hash)&&!matchMedia('(prefers-reduced-motion:re
 <div class="list">
 <a class="card" data-kind="系統" href="#dashboard"><div class="pic"><img src="market.webp" width="1800" height="841" alt=""></div><div class="txt"><div><h3>投資儀表板<small>系統</small></h3><p>股票、期貨與總經指標的整合管理系統</p></div><span>看截圖與說明</span></div></a>
 <a class="card" data-kind="小工具" href="#puzzle"><div class="pic"><img src="puzzle-home.webp" width="1600" height="900" alt="" style="object-position:center 40%"></div><div class="txt"><div><h3>環境拼圖<small>小工具</small></h3><p>不懂程式的人，也能自己安排工作環境，一鍵全部打開</p></div><span>看截圖與說明</span></div></a>
-<a class="card" data-kind="網站" href="#interior"><div class="pic"><img src="fi-home.webp" width="1600" height="900" alt="" style="object-position:center 40%"></div><div class="txt"><div><h3>虛構室內設計<small>網站</small></h3><p>先幫客人弄清楚自己的狀況，再決定要不要找設計師</p></div><span>看截圖與說明</span></div></a>
+<a class="card" data-kind="網站" href="#interior"><div class="pic"><img src="fi-home.webp" width="1600" height="900" alt="" style="object-position:center 40%"></div><div class="txt"><div><h3>虛構室內設計<small>網站</small></h3><p>網頁設計示範：用六個問題，帶客人從不知道怎麼開始，走到預約</p></div><span>看截圖與說明</span></div></a>
+<a class="card" data-kind="網站" href="#site"><div class="pic"><img src="site-cover.webp" width="1600" height="900" alt=""></div><div class="txt"><div><h3>作品集網站<small>網站</small></h3><p>你正在看的這個網站：讓人很快知道我做過什麼、會做什麼</p></div><span>看截圖與說明</span></div></a>
 <a class="card" data-kind="遊戲" href="#game"><div class="pic"><img src="game-board.webp" width="1600" height="900" alt="" style="object-position:center bottom"></div><div class="txt"><div><h3>友情破壞器<small>遊戲</small></h3><p>藏好國王、結盟再背叛的卡牌桌遊，可以和朋友連線玩</p></div><span>看截圖與說明</span></div></a>
 <a class="card" data-kind="遊戲" href="#four-windows"><div class="pic"><img src="fw-title.webp" width="1600" height="900" alt="" style="object-position:center 60%"></div><div class="txt"><div><h3>四格心戰<small>遊戲</small></h3><p>打聽、假裝、質疑，猜出對手四扇窗後面是誰</p></div><span>看截圖與說明</span></div></a>
 </div>
@@ -241,7 +236,7 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 </div><div class="row"><a class="btn" href="#puzzle">回到環境拼圖</a></div></div></section>
 
 <section class="band detail" data-view="interior" hidden><div class="ban"><img src="fi-top.webp" alt="" style="object-position:center 40%"><div class="cap"><div class="in"><a class="back" href="#work">← 回到作品</a><h1 tabindex="-1">虛構室內設計</h1></div></div></div><div class="in">
-<div class="info"><div><p style="margin-top:0">想裝潢的人，常常還不清楚自己的狀況，就要開始找設計師。這個網站先用六題幫客人弄清楚該注意什麼、大概要花多少，再讓他決定要不要諮詢。狀況單純的話，網站會直接說可以自己處理。</p><p>虛構店家，自主作品。我負責：題材與客人設定、網站目標、風格方向、實際操作找問題。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/fictional-interior/" target="_blank" rel="noopener">打開網站</a><a class="btn line" href="#interior-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/fictional-interior" target="_blank" rel="noopener">看程式碼</a></div></div>
+<div class="info"><div><p style="margin-top:0">這是網頁設計的練習，室內設計公司是虛構的題材。想展示的是怎麼規劃網站的流程、內容和畫面。</p><p>想裝潢的人，常常還不清楚自己的狀況，就要開始找設計師。這個網站先用六題幫客人弄清楚該注意什麼、大概要花多少，再讓他決定要不要諮詢。狀況單純的話，網站會直接說可以自己處理。</p><p>我負責：題材與客人設定、網站目標、風格方向、實際操作找問題。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/fictional-interior/" target="_blank" rel="noopener">打開網站</a><a class="btn line" href="#interior-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/fictional-interior" target="_blank" rel="noopener">看程式碼</a></div></div>
 <dl><div><dt>頁面</dt><dd>主頁、案例、自我評估、預約諮詢、常見問題</dd></div><div><dt>客人</dt><dd>第一次買房、老屋翻新、大坪數住宅、開店或辦公室</dd></div><div><dt>自我評估</dt><dd>六題，依客人的種類問不同的問題，不用留電話</dd></div><div><dt>結果</dt><dd>三種建議、費用拆開列出，開店的人還有從開幕日往回排的時間表</dd></div><div><dt>預約</dt><dd>自動帶入評估結果；這是示範表單，資料不會送出</dd></div><div><dt>裝置</dt><dd>電腦與手機瀏覽器都可以打開</dd></div></dl></div>
 <img src="fi-home.webp" width="1600" height="900" alt="虛構室內設計的主頁，背景是傍晚的客廳">
 <div class="shots">
@@ -268,8 +263,39 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 <section><div><h2>功能都對，但少了什麼</h2><p class="day">12 月 30 日</p></div><div><p>功能沒問題，我卻覺得少了什麼。AI 判斷是結果頁只有數字和提醒，看不到完成後的樣子，於是加入同類型空間的畫面，並連到案例。</p></div></section>
 <section><div><h2>知道什麼時候停</h2><p class="day">取捨</p></div><div><p>原本也考慮讓客人自己組裝格局，但手機很難操作，多數人也不會畫格局，所以沒有做。</p><p>最後我發現，答題時已經看過結果頁的那張圖。AI 提議再調整，我決定不改。這個作品要展示的是和 AI 協作設計網頁的能力，不需要一直細修圖片。</p></div></section>
 <section><div><h2>不熟的行業，數字怎麼來</h2><p class="day">誠實</p></div><div><p>我不熟悉裝潢，所以請 AI 查行情，再擬出示範金額。每個出現金額的地方都註明不是實際報價。其中大坪數和開店的依據比較少，開店時間表的週數則是自己設定的。</p></div></section>
-<section><div><h2>目前知道的限制</h2><p class="day">目前</p></div><div><p>還沒請沒看過網站的人測試，不知道別人會卡在哪裡。</p><p>大坪數的客人重視材質和細節，現在只有一個案例和一張圖，還不夠有說服力。</p></div></section>
+<section><div><h2>朋友試用後</h2><p class="day">試用回饋</p></div><div><p>朋友試用了一遍，說開店的施工時間只抓六週，他不太相信，結果也有點像固定台詞。回頭檢查才發現，時間只看裝修程度，沒有考慮坪數和排煙，10 坪和 100 坪算出來都一樣。他說得對。</p><p>他也建議加入財務規劃，或讓客人自己搭配裝潢。這些已經是另一個產品，所以我沒有採用。</p><p>他花了很多時間討論這間公司該怎麼做，我才發現介紹沒有說清楚：我想展示的是網頁設計，不是室內設計。所以我把這句話放到作品介紹的最前面。</p></div></section>
+<section><div><h2>目前知道的限制</h2><p class="day">目前</p></div><div><p>開店時間表的週數還沒把坪數和排煙算進去，這是下一個要改的地方。目前也只有一位朋友試用過，還需要更多人測試。</p><p>大坪數的客人重視材質和細節，現在只有一個案例和一張圖，還不夠有說服力。</p></div></section>
 </div><div class="row acts"><a class="btn" href="#interior">回到虛構室內設計</a></div></div></section>
+
+<section class="band detail" data-view="site" hidden><div class="ban"><img src="site-top.webp" alt="" style="object-position:center 45%"><div class="cap"><div class="in"><a class="back" href="#work">← 回到作品</a><h1 tabindex="-1">作品集網站</h1></div></div></div><div class="in">
+<div class="info"><div><p style="margin-top:0">這個作品集本身也是作品，你現在看到的網站就是成果。</p><p>來看的人可能是朋友、面試官、案主或同好。我希望他們很快知道兩件事：我做過什麼，還有我會做什麼。所以封面先說我是誰，往下依類別看作品，每件作品都附上設計思路。</p><p>我負責：網站目標、風格方向、作品分類、主句與介紹、實際操作找問題。</p><div class="row acts"><a class="btn" href="#site-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/attilas9063.github.io" target="_blank" rel="noopener">看程式碼</a></div></div>
+<dl><div><dt>內容</dt><dd>封面、作品、技能、關於、聯絡</dd></div><div><dt>作品頁</dt><dd>每件作品都有截圖、說明和設計思路</dd></div><div><dt>語言</dt><dd>中文和英文，第一次打開會依瀏覽器的語言決定</dd></div><div><dt>風格</dt><dd>全黑素色，封面的立體方塊會隨滑鼠起伏</dd></div><div><dt>裝置</dt><dd>電腦、平板和手機都可以看</dd></div><div><dt>進度</dt><dd>2026-12-24 上線，持續更新</dd></div></dl></div>
+<img src="site-cover.webp" width="1600" height="900" alt="作品集網站的封面，右邊有一塊亮起的立體方塊">
+<div class="shots">
+<figure><img src="site-first.webp" width="1600" height="900" loading="lazy" alt="第一版網站，亮藍色背景"><figcaption>第一版：我覺得太刺眼，當天就換掉</figcaption></figure>
+<figure><img src="site-intro.webp" width="1600" height="900" loading="lazy" alt="片頭，圖示和名字出現在黑色畫面中間"><figcaption>片頭：零件拼成圖示，再刻出名字</figcaption></figure>
+<figure><img src="site-work.webp" width="1600" height="900" loading="lazy" alt="作品區，上方是分類按鈕，下面兩張一排的卡片"><figcaption>作品區：點分類，只看那一類</figcaption></figure>
+<figure><img src="site-notes.webp" width="1600" height="900" loading="lazy" alt="四格心戰的設計思路頁"><figcaption>設計思路：為什麼這樣做，也寫下還沒解決的問題</figcaption></figure>
+<figure><img src="site-phone.webp" width="1600" height="900" loading="lazy" alt="手機上的封面、作品區和作品頁"><figcaption>手機：同一個網站，版面跟著變</figcaption></figure>
+<figure><img src="site-en.webp" width="1600" height="900" loading="lazy" alt="英文版的封面"><figcaption>英文版：右上角可以切換</figcaption></figure>
+</div></div></section>
+
+<section class="band detail" data-view="site-notes" hidden><div class="in"><a class="back" href="#site">← 回到作品集網站</a>
+<h1 tabindex="-1">作品集網站的設計思路</h1>
+<p class="lead">整理自這個網站的對話、修改紀錄和協作指引，2026 年 12 月 24 日到 30 日。目標、風格和取捨由我決定，AI 提供選項、設計畫面和寫程式。</p>
+<div class="think">
+<section><div><h2>想解決的問題</h2><p class="day">起點</p></div><div><p>朋友、面試官、案主和同好都可能來看，我也想留給自己紀念。不管是誰，我希望他們看完很清楚兩件事：我做過哪些作品，還有我的技能是什麼。</p><p>所以技能不只列出名稱，每一項都要有作品當證明。AI 一度加上接案服務和價格，我只想要作品集，所以拿掉了。</p></div></section>
+<section><div><h2>第一版太刺眼</h2><p class="day">12 月 24 日</p></div><div><p>第一版用了亮藍和亮黃，我的感覺只有太刺眼。AI 列出 24 個問題讓我回答，我也附上五張喜歡的圖片。</p><p>方向很快就清楚了：黑色、素色、有立體感，封面占滿畫面，往下依類別看作品。當天就換成現在的風格。</p></div></section>
+<section><div><h2>在我的電腦上，字特別大</h2><p class="day">實際使用</p></div><div><p>AI 說改好了，我打開正式網站，字還是很大。原來標題只跟著視窗寬度放大，而我的電腦又設定了放大顯示。</p><p>後來字級改成同時看寬度和高度。現在每次修改，都會用我電腦的實際大小再檢查一次。</p></div></section>
+<section><div><h2>切開的圖示</h2><p class="day">12 月 28 日</p></div><div><p>圖示試了好幾個方向。AI 推薦最清楚的那個，我比較喜歡零件切開、中間留縫的感覺，最後把兩者合在一起：切開的 A，後面是一個 T。</p></div></section>
+<section><div><h2>片頭只留三秒</h2><p class="day">12 月 29 日</p></div><div><p>我想讓圖示的零件自己拼起來，再出現「歡迎來到我的網頁」。AI 建議把那句話換成我的名字，也提醒片頭太長，別人會直接關掉。</p><p>最後大約三秒，點一下就能跳過。直接打開某件作品的連結，不會播片頭。</p></div></section>
+<section><div><h2>分類要一眼看懂</h2><p class="day">12 月 29 日</p></div><div><p>作品原本一類一類往下排，我覺得不直覺。後來改成上方一排按鈕，點了只留下那一類，卡片兩個一排。</p></div></section>
+<section><div><h2>先看預覽，再上線</h2><p class="day">合作方式</p></div><div><p>封面、介紹文字和動畫，都先放在只有我看得到的預覽頁，我確認後才更新正式網站。</p><p>我們也把合作的習慣和踩過的雷寫成協作指引。每次開新對話，AI 都要先讀一次，不用我從頭解釋。</p></div></section>
+<section><div><h2>讓外國人也看得懂</h2><p class="day">12 月 30 日</p></div><div><p>我想讓外國人也看得懂，所以加上英文版。瀏覽器的語言裡沒有中文，第一次打開就直接顯示英文。</p></div></section>
+<section><div><h2>特別，但沒有意義</h2><p class="day">12 月 30 日</p></div><div><p>封面下方曾經有一排作品名稱，滑過去，背景的方塊會變成那件作品的造型。效果很特別，但從那裡點進去沒有實際意義，變成的造型別人也看不懂。</p><p>所以我決定整組拿掉，封面只留下我是誰，和接下來可以看什麼。</p></div></section>
+<section><div><h2>目前知道的限制</h2><p class="day">目前</p></div><div><p>英文版的作品截圖還是中文。朋友也說，技能和關於要一直往下滑才看得到，不容易分辨。我決定等內容多一點，再獨立成一頁。</p></div></section>
+</div><div class="row acts"><a class="btn" href="#site">回到作品集網站</a></div></div></section>
+
 
 <section class="band detail" data-view="game" hidden><div class="ban"><img src="game-board.webp" alt="" style="object-position:center bottom"><div class="cap"><div class="in"><a class="back" href="#work">← 回到作品</a><h1 tabindex="-1">友情破壞器</h1></div></div></div><div class="in">
 <div class="info"><div><p style="margin-top:0">每個人守著一排長得一樣的棋子，其中一顆是國王，位置只有自己知道。玩家輪流窺探、攻擊、結盟與背叛，在守住自己國王的同時，想辦法打倒別人。</p><p>我負責：玩法規劃、架構、收集玩家回饋。</p><div class="row acts"><a class="btn" href="https://attilas9063.github.io/friendship-breaker/" target="_blank" rel="noopener">開始玩</a><a class="btn line" href="#game-notes">設計思路</a><a class="btn line" href="https://github.com/Attilas9063/friendship-breaker" target="_blank" rel="noopener">看程式碼</a></div></div>
@@ -341,6 +367,67 @@ button.btn{border:0;font:inherit;font-weight:500;cursor:pointer}
 <script>
 // 英文版：左邊是頁面上的中文原文，右邊是英文（引號用直的，彎的在這個字型裡會太寬）。改了中文，這裡的左邊也要跟著改，不然那一段在英文版會顯示中文
 const EN={
+"作品集網站":"Portfolio Website",
+"你正在看的這個網站：讓人很快知道我做過什麼、會做什麼":"The site you are on now: it quickly shows what I have made and what I can do",
+"這個作品集本身也是作品，你現在看到的網站就是成果。":"This portfolio is a project too, and the site you're looking at is the result.",
+"來看的人可能是朋友、面試官、案主或同好。我希望他們很快知道兩件事：我做過什麼，還有我會做什麼。所以封面先說我是誰，往下依類別看作品，每件作品都附上設計思路。":"Visitors might be friends, interviewers, clients or people who share my interests. I want them to learn two things quickly: what I've made, and what I can do. So the cover says who I am, the projects below are sorted by type, and each one comes with design notes.",
+"我負責：網站目標、風格方向、作品分類、主句與介紹、實際操作找問題。":"My part: the site's goals, style direction, project categories, headline and introduction, and finding problems by using it.",
+"內容":"Contents",
+"封面、作品、技能、關於、聯絡":"Cover, projects, skills, about, contact",
+"作品頁":"Project pages",
+"每件作品都有截圖、說明和設計思路":"Every project has screenshots, a description and design notes",
+"語言":"Language",
+"中文和英文，第一次打開會依瀏覽器的語言決定":"Chinese and English, chosen by your browser language on the first visit",
+"風格":"Style",
+"全黑素色，封面的立體方塊會隨滑鼠起伏":"Plain and all black, with 3D blocks on the cover that rise under the mouse",
+"電腦、平板和手機都可以看":"Works on computers, tablets and phones",
+"進度":"Status",
+"2026-12-24 上線，持續更新":"Live since 2026-12-24, still being updated",
+"第一版網站，亮藍色背景":"The first version, with a bright blue background",
+"第一版：我覺得太刺眼，當天就換掉":"First version: too glaring for me, replaced the same day",
+"片頭，圖示和名字出現在黑色畫面中間":"The opening, with the logo and name on a black screen",
+"片頭：零件拼成圖示，再刻出名字":"Opening: the parts form the logo, then the name is carved",
+"作品區，上方是分類按鈕，下面兩張一排的卡片":"The projects section, with category buttons above two cards per row",
+"作品區：點分類，只看那一類":"Projects: pick a category to see only that type",
+"四格心戰的設計思路頁":"The design notes page for Four Windows",
+"設計思路：為什麼這樣做，也寫下還沒解決的問題":"Design notes: why it was made this way, and what isn't solved yet",
+"手機上的封面、作品區和作品頁":"The cover, projects section and a project page on a phone",
+"手機：同一個網站，版面跟著變":"Phone: same site, with a layout that adapts",
+"英文版的封面":"The cover in English",
+"英文版：右上角可以切換":"English version: switch at the top right",
+"朋友、面試官、案主和同好都可能來看，我也想留給自己紀念。不管是誰，我希望他們看完很清楚兩件事：我做過哪些作品，還有我的技能是什麼。":"Friends, interviewers, clients and people with the same interests might all visit, and I also wanted a record for myself. Whoever it is, I want them to leave knowing two things: what I've made, and what my skills are.",
+"所以技能不只列出名稱，每一項都要有作品當證明。AI 一度加上接案服務和價格，我只想要作品集，所以拿掉了。":"So skills aren't just listed by name: each one needs a project as proof. At one point AI added freelance services and prices. I only wanted a portfolio, so those were removed.",
+"第一版太刺眼":"The first version was too glaring",
+"第一版用了亮藍和亮黃，我的感覺只有太刺眼。AI 列出 24 個問題讓我回答，我也附上五張喜歡的圖片。":"The first version used bright blue and bright yellow, and all I felt was glare. AI gave me 24 questions to answer, and I added five images I liked.",
+"方向很快就清楚了：黑色、素色、有立體感，封面占滿畫面，往下依類別看作品。當天就換成現在的風格。":"The direction soon became clear: black, plain and three-dimensional, with a cover that fills the screen and projects sorted by type below. It changed to the current style that same day.",
+"在我的電腦上，字特別大":"The text was huge on my computer",
+"實際使用":"Real use",
+"AI 說改好了，我打開正式網站，字還是很大。原來標題只跟著視窗寬度放大，而我的電腦又設定了放大顯示。":"AI said it was fixed, but when I opened the live site the text was still huge. The headline only scaled with the window's width, and my computer also has display scaling turned on.",
+"後來字級改成同時看寬度和高度。現在每次修改，都會用我電腦的實際大小再檢查一次。":"The text size now depends on both width and height, and every change is also checked at my computer's actual size.",
+"切開的圖示":"A logo cut into parts",
+"12 月 28 日":"December 28",
+"圖示試了好幾個方向。AI 推薦最清楚的那個，我比較喜歡零件切開、中間留縫的感覺，最後把兩者合在一起：切開的 A，後面是一個 T。":"We tried several directions for the logo. AI recommended the clearest one, but I preferred the look of separate parts with gaps between them. The final version combines both: an A cut in two, with a T behind it.",
+"片頭只留三秒":"A three-second opening",
+"12 月 29 日":"December 29",
+"我想讓圖示的零件自己拼起來，再出現「歡迎來到我的網頁」。AI 建議把那句話換成我的名字，也提醒片頭太長，別人會直接關掉。":"I wanted the parts of the logo to come together, followed by 'Welcome to my website'. AI suggested using my name instead, and warned that people would leave if the opening ran too long.",
+"最後大約三秒，點一下就能跳過。直接打開某件作品的連結，不會播片頭。":"It ended up at about three seconds, and one click skips it. Opening a link straight to a project doesn't play it.",
+"分類要一眼看懂":"Categories you get at a glance",
+"作品原本一類一類往下排，我覺得不直覺。後來改成上方一排按鈕，點了只留下那一類，卡片兩個一排。":"Projects used to be stacked type by type, which didn't feel intuitive to me. Now there's a row of buttons at the top: pick one and only that type stays, two cards per row.",
+"先看預覽，再上線":"Preview first, then go live",
+"合作方式":"How we work",
+"封面、介紹文字和動畫，都先放在只有我看得到的預覽頁，我確認後才更新正式網站。":"Changes to the cover, introductions and animation go to a preview page only I can see. The live site is updated after I approve them.",
+"我們也把合作的習慣和踩過的雷寫成協作指引。每次開新對話，AI 都要先讀一次，不用我從頭解釋。":"Our working habits and past mistakes are also written down in a guide. AI reads it at the start of every new chat, so I don't have to explain everything again.",
+"讓外國人也看得懂":"Making it readable for more people",
+"我想讓外國人也看得懂，所以加上英文版。瀏覽器的語言裡沒有中文，第一次打開就直接顯示英文。":"I wanted people from other countries to understand the site, so it now has an English version. If Chinese isn't among your browser's languages, it opens in English the first time.",
+"特別，但沒有意義":"Special, but pointless",
+"封面下方曾經有一排作品名稱，滑過去，背景的方塊會變成那件作品的造型。效果很特別，但從那裡點進去沒有實際意義，變成的造型別人也看不懂。":"The bottom of the cover once had a row of project names. Hover over one, and the blocks behind it would turn into a shape for that project. It looked special, but opening a project from there served no real purpose, and the shapes didn't mean anything to visitors.",
+"所以我決定整組拿掉，封面只留下我是誰，和接下來可以看什麼。":"So I took the whole thing out. The cover now only says who I am and where to go next.",
+"英文版的作品截圖還是中文。朋友也說，技能和關於要一直往下滑才看得到，不容易分辨。我決定等內容多一點，再獨立成一頁。":"Screenshots in the English version are still in Chinese. A friend also said you have to scroll a long way to reach the skills and about sections, and they're hard to tell apart. I decided to give them their own page once there's more to show.",
+"作品集網站的封面，右邊有一塊亮起的立體方塊":"The cover of this portfolio, with one lit 3D block on the right",
+"← 回到作品集網站":"← Back to Portfolio Website",
+"作品集網站的設計思路":"Design notes: Portfolio Website",
+"整理自這個網站的對話、修改紀錄和協作指引，2026 年 12 月 24 日到 30 日。目標、風格和取捨由我決定，AI 提供選項、設計畫面和寫程式。":"Compiled from this site's chats, change history and working guide, December 24 to 30, 2026. I decided the goals, style and trade-offs; AI offered options, designed the screens and wrote the code.",
+"回到作品集網站":"Back to Portfolio Website",
 "作品":"Work",
 "技能":"Skills",
 "關於":"About",
@@ -698,7 +785,6 @@ const EN={
 "虛構室內設計":"Fictional Interior",
 "先想清楚客人會問什麼，再決定網站怎麼帶路。":"Working out what visitors will ask first, then deciding how the site should guide them.",
 "網站":"Websites",
-"先幫客人弄清楚自己的狀況，再決定要不要找設計師":"Helps people understand their own situation first, then decide whether they need a designer",
 "虛構室內設計：把不知從何問起的客人，帶到清楚自己要什麼":"Fictional Interior: takes people who don't know where to start and helps them see what they need",
 "頁面":"Pages",
 "主頁、案例、自我評估、預約諮詢、常見問題":"Home, examples, self-assessment, booking, FAQ",
@@ -712,7 +798,6 @@ const EN={
 "自動帶入評估結果；這是示範表單，資料不會送出":"Fills in the assessment results automatically. It is a demo form, so nothing is sent",
 "電腦與手機瀏覽器都可以打開":"Computer and mobile browsers. The site is in Chinese only",
 "想裝潢的人，常常還不清楚自己的狀況，就要開始找設計師。這個網站先用六題幫客人弄清楚該注意什麼、大概要花多少，再讓他決定要不要諮詢。狀況單純的話，網站會直接說可以自己處理。":"People who want to renovate often have to look for a designer before they understand their own situation. This site starts with six questions that show what to watch for and roughly what it costs, then lets them decide whether to book a consultation. If the job is simple, it says plainly that they can handle it themselves.",
-"虛構店家，自主作品。我負責：題材與客人設定、網站目標、風格方向、實際操作找問題。":"A fictional business and a self-initiated project. My part: the topic and audience, the goal of the site, the visual direction, and finding problems by using it.",
 "打開網站":"Open the site",
 "虛構室內設計的主頁，背景是傍晚的客廳":"Home page of Fictional Interior, with an evening living room in the background",
 "自我評估第四題，選了漏水和電線很舊":"Question four of the self-assessment, with leaks and old wiring selected",
@@ -764,12 +849,20 @@ const EN={
 "不熟的行業，數字怎麼來":"Numbers for a trade I don't know",
 "誠實":"Honesty",
 "我不熟悉裝潢，所以請 AI 查行情，再擬出示範金額。每個出現金額的地方都註明不是實際報價。其中大坪數和開店的依據比較少，開店時間表的週數則是自己設定的。":"I don't know the renovation trade, so I had AI look up market prices and draft sample figures from them. Prices are marked as samples, not real quotes. The figures for large homes and shops have less to go on, and the weeks in the shop schedule are our own assumptions.",
-"還沒請沒看過網站的人測試，不知道別人會卡在哪裡。":"Nobody new to the site has tested it yet, so I don't know where people will get stuck.",
 "大坪數的客人重視材質和細節，現在只有一個案例和一張圖，還不夠有說服力。":"People with large homes care about materials and detail. One example and one picture isn't convincing enough yet.",
 "← 回到虛構室內設計":"← Back to Fictional Interior",
 "虛構室內設計的設計思路":"Fictional Interior: design notes",
 "整理自這個網站的設計思路、版本紀錄和協作過程，2026 年 12 月 29 日到 30 日。題材、方向和取捨由我決定，AI 提供選項、查資料、寫文案和寫程式。":"Based on this site's design notes, version history and collaboration record, December 29 to 30, 2026. The topic, direction and trade-offs were my decisions. AI offered options, did the research, and wrote the copy and the code.",
-"回到虛構室內設計":"Back to Fictional Interior"
+"回到虛構室內設計":"Back to Fictional Interior",
+"網頁設計示範：用六個問題，帶客人從不知道怎麼開始，走到預約":"A web design showcase: six questions take visitors from not knowing where to start to booking",
+"我負責：題材與客人設定、網站目標、風格方向、實際操作找問題。":"My part: the topic and audience, the goal of the site, the visual direction, and finding problems by using it.",
+"這是網頁設計的練習，室內設計公司是虛構的題材。想展示的是怎麼規劃網站的流程、內容和畫面。":"This is a web design exercise, and the interior design company is a fictional subject. What it shows is how I plan a site's flow, content and look.",
+"開店時間表的週數還沒把坪數和排煙算進去，這是下一個要改的地方。目前也只有一位朋友試用過，還需要更多人測試。":"The shop schedule doesn't take floor area or ventilation into account yet, and that is the next thing to fix. Only one friend has tried the site so far, so it needs more testing.",
+"朋友試用後":"After a friend tried it",
+"試用回饋":"Feedback",
+"朋友試用了一遍，說開店的施工時間只抓六週，他不太相信，結果也有點像固定台詞。回頭檢查才發現，時間只看裝修程度，沒有考慮坪數和排煙，10 坪和 100 坪算出來都一樣。他說得對。":"A friend went through it. He didn't believe a shop could be fitted out in just six weeks, and said the results felt a bit scripted. Checking back, I found the schedule only looks at how much work is done, not the floor area or ventilation, so 10 ping (about 33 m²) and 100 ping come out the same. He was right.",
+"他也建議加入財務規劃，或讓客人自己搭配裝潢。這些已經是另一個產品，所以我沒有採用。":"He also suggested adding financial planning, or letting visitors put together their own interior. Those would be a different product, so I left them out.",
+"他花了很多時間討論這間公司該怎麼做，我才發現介紹沒有說清楚：我想展示的是網頁設計，不是室內設計。所以我把這句話放到作品介紹的最前面。":"He spent a long time discussing how the company should work. That told me the introduction wasn't clear: I wanted to show web design, not interior design. So that now comes first in the introduction."
 };
 const tr=t=>document.documentElement.lang==='en'&&EN[t]||t;
 {
@@ -834,7 +927,7 @@ const turn=()=>{
   const ban=page.querySelector('.ban img'),cap=page.querySelector('.cap'),bar=document.querySelector('.bar'),name=(el,n)=>{el.style.viewTransitionName=n};
   const seen=()=>{const q=card.getBoundingClientRect();return q.bottom>60&&q.top<innerHeight};
   const doc=document.documentElement,dir=v===page?'grow':'shrink';
-  doc.classList.remove('grow','shrink');doc.classList.add(dir);doc.style.setProperty('--p',{game:'100%','four-windows':'60%',puzzle:'40%',interior:'40%'}[page.dataset.view]||'0%');
+  doc.classList.remove('grow','shrink');doc.classList.add(dir);doc.style.setProperty('--p',{game:'100%','four-windows':'60%',puzzle:'40%',interior:'40%',site:'45%'}[page.dataset.view]||'0%');
   name(bar,'bar');
   if(v===page){if(seen())name(card,'shot')}else{const q=ban.getBoundingClientRect();if(q.bottom>60){name(ban,'shot');name(cap,'cap')}}
   const vt=document.startViewTransition(async()=>{
@@ -906,43 +999,19 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let W=0,H=0,a=0,tiles=[],mx=-1e4,my=-1e4,seen=true,last=0;
 let intro=!still&&document.documentElement.classList.contains('intro'),t0=0,far=1,waves=[],pulsed=false,low=false,slow=0;
 const rnd=(i,j)=>{const s=Math.sin(i*127.1+j*311.7)*43758.5453;return s-Math.floor(s)};
-// 方塊變成作品：每塊的高度、亮度、明暗、左右位移，都用彈簧慢慢追上目標，隨時切換也不會跳
-let shape='',prev='',swT=-1e5,Z=.6,fx=0,fy=0,cam={z:1,x:0,y:0},cv={z:0,x:0,y:0};
-const bars=[.5,1.05,.8,1.55,1.25,2.1,2.8];
-const shapes={
-  // 長條圖：沿著斜線排開，一根比一根高
-  dashboard:(i,j)=>{const b=i===0&&Math.abs(j)<4?bars[3-j]:0;return b?[b,j===-3?1:.3+b*.13,1.2,0]:[0,0,.55,0]},
-  // 四扇窗：2×2 的四個區塊，輪流亮起
-  'four-windows':(i,j,t,now)=>{if(!i||!j||Math.abs(i)>2||Math.abs(j)>2)return[0,0,.5,0];const q=i<0?(j<0?0:3):(j<0?1:2);return[.85,q===(still?2:Math.floor((now-swT)/1100+2)%4)?1:.1,1.1,0]},
-  // 拼圖：三塊大小不同的視窗依序拼上底板，最後一起亮
-  puzzle:(i,j,t,now)=>{if(Math.abs(i)>2||Math.abs(j)>2)return[0,0,.5,0];if(Math.abs(i)===2||Math.abs(j)===2)return[.22,0,1,0];const q=i<1?0:j<0?1:2,c=still?4e3:(now-swT)%6400,up=c>350+q*650;return[up?[1,1.4,.72][q]:.05,up?(c>2500?[.8,1,.62][q]:.14):0,1.15,0]},
-  // 平面圖上的門：後面一道牆，門扇從關到開，掃過的地方跟著亮起
-  interior:(i,j,t,now)=>{i++;if(Math.abs(i)>3||j<-2||j>2)return[0,0,.5,0];const c=still?4e3:(now-swT)%6200,open=c>700&&c<5300,mid=c>700&&c<1150||c>4850&&c<5300;
-    if(j===-2)return i<0||i>2?[1,.06,1.15,0]:open?[.05,.12,1,0]:[1.05,i===0?.9:.75,1.15,0];
-    if(i<0||i>2)return[0,0,.55,0];const y=j+2,leaf=mid?i===y||i===y-1&&y<3:i===0&&y<4,r=Math.hypot(i,y);
-    if(open&&leaf&&r<4.1)return[1.05,.95,1.15,0];return open&&r<3.3?[.08,mid&&i<y?0:.22,1,0]:[0,0,.6,0]},
-  // 裂成兩半：原本靠在一起的兩塊亮方塊，被裂縫分開
-  game:(i,j,t)=>{const s=i+j,u=i-j,left=u<0||(u===0&&(s&3)===0),e=Math.exp(-Math.abs(u)/2);const two=s===1&&Math.abs(u)===1;return[two?1.55:(.85+t.r*.4)*e,two?1:.1*e,.6+.7*e,left?-1.05:1.05]}
-};
-const camY={interior:1.1,dashboard:1.65,'four-windows':.3,game:.2,puzzle:.35};
-const spring=(o,v,k,to,w,dt)=>{const d=o[k]-to,q=v[k]+w*d,e=Math.exp(-w*dt);o[k]=to+(d+q*dt)*e;v[k]=(v[k]-w*q*dt)*e};
 const size=()=>{
   const r=hero.getBoundingClientRect(),d=low?1:Math.min(devicePixelRatio||1,2);if(!r.width)return;
   W=r.width;H=r.height;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0);
   a=Math.max(62,Math.min(130,W/12,H/5.2));tiles=[];
   const yy=a*.56,lx=W*(W<700?.72:.74),ly=H*(W<700?.26:.5);
-  Z=Math.min(.72,W*(W<700?.92:.45)/9.4/a,H*(W<700?.46:.92)/7.9/a);
   // 亮起的那塊（最靠近畫面右側中間的）
   let ls=0,lu=0,bd=1e9;
   for(let s=-1;s<H/yy+2;s++)for(let u=-1;u<W/a+2;u++)if(!(s+u&1)){const q=Math.hypot(u*a-lx,s*yy-ly);if(q<bd){bd=q;ls=s;lu=u}}
-  fx=lu*a;fy=ls*yy;const li=(ls+lu)/2,lj=(ls-lu)/2;far=1;
-  // 變形時鏡頭會拉遠，所以畫面外也先備好方塊
-  const X0=Math.floor(lu-W/a/Z-2),X1=Math.ceil(lu+W/a/Z+2),S0=Math.floor(ls-H/yy/Z-4),S1=Math.ceil(ls+H/yy/Z+6);
-  for(let s=S0;s<=S1;s++)for(let u=X0;u<=X1;u++){
+  const fx=lu*a,fy=ls*yy;far=1;
+  for(let s=-2;s<H/yy+4;s++)for(let u=-2;u<W/a+3;u++){
     if(s+u&1)continue;
     const i=(s+u)/2,j=(s-u)/2,x=u*a,y=s*yy;
-    const t={x,y,i:i-li,j:j-lj,r:rnd(i,j),p:rnd(j,i)*6.3,h:0,lit:s===ls&&u===lu,d:Math.hypot(x-fx,(y-fy)/.56),m:0,fh:0,fl:0,k:1,dx:0};
-    t.v={m:0,fh:0,fl:0,k:0,dx:0};tiles.push(t);
+    const t={x,y,r:rnd(i,j),p:rnd(j,i)*6.3,h:0,lit:s===ls&&u===lu,d:Math.hypot(x-fx,(y-fy)/.56)};tiles.push(t);
     if(x>=-a*1.2&&x<=W+a*1.2&&y>=-a&&y<=H+a*1.6)far=Math.max(far,t.d);
   }
   draw(performance.now());
@@ -961,25 +1030,18 @@ const draw=now=>{
   if(intro&&!pulsed&&T>1600){pulsed=true;const l=tiles.find(t=>t.lit);if(l)waves.push({x:l.x,y:l.y,t:now,k:.55})}
   waves=waves.filter(v=>now-v.t<2600);
   g.fillStyle='#050506';g.fillRect(0,0,W,H);
-  const dt=still?9:Math.min(.05,Math.max(0,now-last)/1000);
-  spring(cam,cv,'z',shape?Z:1,5.5,dt);
-  spring(cam,cv,'x',shape?W*(W<700?.5:.74)-fx:0,5.5,dt);spring(cam,cv,'y',shape?H*(W<700?.25:.44)-fy+camY[shape]*a*Z:0,5.5,dt);
-  const A=a,z=cam.z;
-  for(const o of tiles){
-    // 由近到遠依序變形
-    const f=shapes[now-swT>o.d/A*38?shape:prev],to=f?f(o.i,o.j,o,now):[0,0,1,0],sv=o.v;
-    spring(o,sv,'m',f?1:0,7,dt);spring(o,sv,'fh',to[0],6.5,dt);spring(o,sv,'fl',to[1],7,dt);spring(o,sv,'k',to[2],7,dt);spring(o,sv,'dx',to[3],5.5,dt);
-    const a=A*z,w=a*.965,b=a*.56*.965,t={x:fx+cam.x+(o.x+o.dx*A-fx)*z,y:fy+cam.y+(o.y-fy)*z,r:o.r,p:o.p,d:o.d,lit:o.lit,m:Math.min(1,Math.max(0,o.m))};
-    if(t.x<-a*1.2||t.x>W+a*1.2||t.y<-a*1.3||t.y>H+a*(1.6+o.fh))continue;
-    const near=Math.max(0,1-Math.hypot(t.x-mx,(t.y-my)*1.5)/(A*3.2))*(1-t.m);
-    const u=Math.min(1,Math.max(0,(T-(1-t.d/far)*1000)/750)),e3=sm(u),o0=(t.lit?sm((T-1500)/750):0)*(1-t.m),on=Math.min(1,Math.max(0,o0+o.fl)),fl=intro?Math.exp(-Math.pow((u-.5)/.2,2)):0;
+  const w=a*.965,b=a*.56*.965;
+  for(const t of tiles){
+    if(t.x<-a*1.2||t.x>W+a*1.2||t.y<-a*1.3||t.y>H+a*1.6)continue;
+    const near=Math.max(0,1-Math.hypot(t.x-mx,(t.y-my)*1.5)/(a*3.2));
+    const u=Math.min(1,Math.max(0,(T-(1-t.d/far)*1000)/750)),e3=sm(u),on=t.lit?sm((T-1500)/750):0,fl=intro?Math.exp(-Math.pow((u-.5)/.2,2)):0;
     const goal=t.r*.5+(still?0:Math.sin(now/2600+t.p)*.05)+near*near*.42;
-    o.h+=(goal-o.h)*(still||!o.h?1:ease);const lift=o.h*(1-t.m*.85)+o.fh;
+    t.h+=(goal-t.h)*(still||!t.h?1:ease);
     // 點擊的波紋：一圈往外推，越遠越弱
-    let wv=0;for(const v of waves){const s=(now-v.t)/1000,q=(Math.hypot(t.x-v.x,(t.y-v.y)/.56)-s*A*6.5)/(A*1.15);wv+=pw(v,now)*Math.exp(-q*q)*Math.cos(q*1.6)}
-    if(t.lit)for(const v of waves)wv+=pw(v,now)*Math.exp(-Math.pow(Math.hypot(t.x-v.x,(t.y-v.y)/.56)/(A*2.5),2))*.8;
+    let wv=0;for(const v of waves){const s=(now-v.t)/1000,q=(Math.hypot(t.x-v.x,(t.y-v.y)/.56)-s*a*6.5)/(a*1.15);wv+=pw(v,now)*Math.exp(-q*q)*Math.cos(q*1.6)}
+    if(t.lit)for(const v of waves)wv+=pw(v,now)*Math.exp(-Math.pow(Math.hypot(t.x-v.x,(t.y-v.y)/.56)/(a*2.5),2))*.8;
     g.globalAlpha=Math.min(1,u*2.2);
-    const x=t.x,y=t.y-lift*a-o0*a*.34-wv*a*.5+(1-e3)*a*1.5,k=t.y+a*1.3,L=(.55+.45*Math.min(1,Math.max(0,x/W)))*o.k,D=a*(1.5+o.fh),up=near*14+Math.max(0,wv)*26+fl*30;
+    const x=t.x,y=t.y-t.h*a-on*a*.34-wv*a*.5+(1-e3)*a*1.5,k=t.y+a*1.3,L=(.55+.45*Math.min(1,Math.max(0,x/W))),D=a*1.5,up=near*14+Math.max(0,wv)*26+fl*30;
     let s=g.createLinearGradient(0,y,0,y+D);s.addColorStop(0,gray((19+21*on)*L));s.addColorStop(1,'#040405');
     poly(s,x-w,y,x,y+b,x,k+b,x-w,k);
     s=g.createLinearGradient(0,y,0,y+D);s.addColorStop(0,gray((30+28*on)*L+up*.5));s.addColorStop(1,'#050506');
@@ -995,32 +1057,12 @@ const draw=now=>{
   }
   g.globalAlpha=1;
 };
-const loop=now=>{if(!still&&seen&&!document.hidden&&W&&(intro||waves.length||now-swT<2600||now-last>30)){if(intro&&!t0&&!document.documentElement.classList.contains('hold'))t0=now;
+const loop=now=>{if(!still&&seen&&!document.hidden&&W&&(intro||waves.length||now-last>30)){if(intro&&!t0&&!document.documentElement.classList.contains('hold'))t0=now;
     // 跟不上時自動降低畫質
-    if(!low&&(intro||waves.length||now-swT<2600)&&now-last<400){slow=now-last>40?slow+1:Math.max(0,slow-1);if(slow>8&&devicePixelRatio>1){low=true;size()}}
+    if(!low&&(intro||waves.length)&&now-last<400){slow=now-last>40?slow+1:Math.max(0,slow-1);if(slow>8&&devicePixelRatio>1){low=true;size()}}
     draw(now);last=now}requestAnimationFrame(loop)};
 const ro=new ResizeObserver(size);ro.observe(hero);
 const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting});io.observe(hero);
-// 滑過（手機用點的）作品名稱，方塊就變成那件作品
-const pick=document.getElementById('pick'),links=[...pick.querySelectorAll('a')];
-let back=0,touch=false;
-const morph=n=>{
-  clearTimeout(back);if(n===shape)return;
-  prev=shape;shape=n;swT=performance.now();links.forEach(x=>{const on=x.hash==='#'+n;x.classList.toggle('on',on);x.classList.toggle('go',on&&touch)});
-  if(still){swT=-1e5;draw(performance.now())}
-};
-const relax=()=>{clearTimeout(back);back=setTimeout(()=>morph(''),260)};
-links.forEach(l=>{
-  const n=l.hash.slice(1);
-  l.addEventListener('pointerdown',e=>{touch=e.pointerType!=='mouse'});
-  l.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){touch=false;morph(n)}});
-  l.addEventListener('focus',()=>{if(l.matches(':focus-visible')&&!touch)morph(n)});
-  l.addEventListener('blur',()=>{if(!touch)relax()});
-  l.addEventListener('click',e=>{if(touch&&shape!==n){e.preventDefault();morph(n)}});
-});
-pick.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')relax()});
-hero.addEventListener('click',e=>{if(!e.target.closest('a'))morph('')});
-addEventListener('hashchange',()=>morph(''));
 hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
 hero.addEventListener('click',e=>{if(still||e.target.closest('a'))return;const r=hero.getBoundingClientRect();waves.push({x:e.clientX-r.left,y:e.clientY-r.top,t:performance.now()});if(waves.length>6)waves.shift()});
 hero.addEventListener('mousedown',e=>{if(e.target===hero)e.preventDefault()});
